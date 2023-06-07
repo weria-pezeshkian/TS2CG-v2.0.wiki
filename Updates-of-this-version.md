@@ -1,0 +1,1 @@
+1) Surfaces with open edge can now be handled.
