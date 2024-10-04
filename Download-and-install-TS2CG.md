@@ -1,12 +1,39 @@
-Download the latest version of the TS2CG from
+## Installation
 
-https://github.com/marrink-lab/TS2CG1.1
+### Prerequisites
 
-For compiling, gcc version 8.3.0 or above is needed.
+TS2CG is implemented in C++ and includes three separate scripts. *Pointillism* (PLM) and *Membrane
+Builder* (PCG) and *Solvate* (SOL).
 
-In the source code folder, execute the script compile.sh as
+The minimum installation requirements are:
+- Up-to-date *C++ compilers*.
+- *Python* 3.6 or later.
+- *CMake* version 3.10 or later.
 
-./compile.sh
+TS2CG builds with the CMake build system, requiring at least version 3.10. You can check whether
+CMake is installed, and what version it is, with
 
-In this folder, two binary files will be generated: PLM and PCG (and a SOL script for adding solvent to the systems). PLM performs pointillism (Step 1 and 2) and PCG performs Membrane builder (Step 3 and 4).
+```console
+cmake --version
+```
 
+If you need to install CMake, then first check whether your platform’s package management system
+provides a suitable version, or visit the [CMake installation](https://cmake.org/resources/) page
+for pre-compiled binaries, source code and installation instructions.
+
+### Install _TS2CG_
+#### From PyPi
+```console
+pip3 install TS2CG
+```
+#### Directly from GitHub
+```console
+pip3 install git+https://github.com/weria-pezeshkian/TS2CG1.2
+```
+#### From source
+```console
+git clone https://github.com/weria-pezeshkian/TS2CG1.2
+cd TS2CG1.2
+python3 -m venv venv && source venv/bin/activate # Not required, but often convenient.
+pip3 install .
+```
