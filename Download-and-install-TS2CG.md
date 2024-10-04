@@ -37,7 +37,7 @@ cd TS2CG1.2
 python3 -m venv venv && source venv/bin/activate # Not required, but often convenient.
 pip3 install .
 ```
-#### Installation is similar to the older versions
+#### To install it similarly to the older versions, follow these steps
 ```
 cd TS2CG1.2/MembraneBuilder
 g++ -c -O3 *.cpp
