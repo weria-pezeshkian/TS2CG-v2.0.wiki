@@ -6,7 +6,7 @@ TS2CG is implemented in C++ and includes three separate scripts. *Pointillism* (
 Builder* (PCG) and *Solvate* (SOL).
 
 The minimum installation requirements are:
-- Up-to-date *C++ compilers*.
+- Up-to-date *C++ compilers*. (No specific need for c++11 or any of the above)
 - *Python* 3.6 or later.
 - *CMake* version 3.10 or later.
 
