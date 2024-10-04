@@ -37,3 +37,21 @@ cd TS2CG1.2
 python3 -m venv venv && source venv/bin/activate # Not required, but often convenient.
 pip3 install .
 ```
+#### Installation is similar to the older versions
+```
+cd TS2CG1.2/MembraneBuilder
+g++ -c -O3 *.cpp
+g++ -o PCG *.o
+
+cd TS2CG1.2/Pointillism
+g++ -c -O3 *.cpp
+g++ -o PLM *.o
+
+cd TS2CG1.2/Solvate
+g++ -c -O3 *.cpp
+g++ -o SOL *.o
+
+cp PCG ../
+cp PLM ../
+cp SOL ../
+```
