@@ -73,5 +73,48 @@ This will generate the following topology file:
      POPE  100     
 ```
 
-### Automatized circular domains
+You can find a script named **run_tut3.sh** in the tut3 folder. This script will generate a mixed POPC/DOPC/POPE vesicle with three domains and run the TS2CG outputs using GROMACS, following the following steps:
+
+1. **Energy Minimization with Softcore Potential**: Perform a short, 100-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
+2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
+3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
+
+
+### Automatized circular domains:
+
+An alternate approach to place circular domains at certain positions is provided with the DAI tool. Consider **Sphere2.tsi**, which is an exact copy of the original **Sphere.tsi**.
+
+Use **Sphere2.tsi** without adding any lipid domains and execute PLM with the following command:
+
+```
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4   4   4
+```
+
+Next, choose the lines to add a circular domain. Here, we chose the points 4152, 6642 and 4398. We will select domain 1 for point 4152 and 6642 and domain 2 for 4398. The rest will remain domain 0.
+
+To place a circular lipid domain with domain ID 1 and a radius of 6 around points [4152, 6642], execute the following commands:
+
+```
+TS2CG DAI -p point -r 6 -d 1 -dummy 4152, 6642
+```
+
+r gives the radius of the circle around the points and d tells the DAI program to populate it with domain 1. Analogously, the program is called for domain 2.
+
+```
+TS2CG DAI -p point -r 4.5 -d 2 -dummy 4398
+```
+
+This will update the point folder and place a circular domain with domain ID 2 a radius of 4.5 around point 4398.
+
+Note, that if the circle for domain 2 overlaps a circle for domain 1, it will here overwrite the domain 1.
+
+After defining the domains, place the lipids using the .str file with the following command:
+
+```
+TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system
+```
+
+This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial.
+
+
 
