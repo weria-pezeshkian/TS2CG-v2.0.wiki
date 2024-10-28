@@ -14,9 +14,9 @@ The remaining lines remain unchanged as an empty domain field will default to do
 
 ---
 >  **NOTE**
-
+>
 >  Here, the choice of lines appears, of course, rather random. A more hand-picked variant is running
-
+>
 > ```
 > TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2   0.2   0.2 -Mashno 0
 > ```
