@@ -12,17 +12,17 @@ Consider the **Sphere.tsi** file and open it as a text file. We will change line
 
 The remaining lines remain unchanged as an empty domain field will default to domain 0.
 
----
-> **NOTE**
+:::
+ **NOTE**
 
-> Here, the choice of lines appears, of course, rather random. A more hand-picked variant is running
+ Here, the choice of lines appears, of course, rather random. A more hand-picked variant is running
 
 ```
 TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2   0.2   0.2 -Mashno 0
 ```
-> which will create a down-scaled sphere. Navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (for instance, VMD). Here, you can visualize the lines to choose and then change the appropriate lines in the **extended.tsi** file. Then continue this tutorial with **extended.tsi** instead of **Sphere.tsi**.
+ which will create a down-scaled sphere. Navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (for instance, VMD). Here, you can visualize the lines to choose and then change the appropriate lines in the **extended.tsi** file. Then continue this tutorial with **extended.tsi** instead of **Sphere.tsi**.
 
----
+:::
 
 Lastly, modify the **input.str** file to define the lipid composition for each domain:
 
