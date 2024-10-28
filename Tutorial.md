@@ -1,33 +1,58 @@
-## Tutorial 1
-In this tutorial we will use a simple TS file (sphere) to create a vesicle. We choose this shape because it is small and can be run on your local machines. However, the same scheme can be used for any other TS files.
+## Tutorials
 
-From the files folder select the Sphere.tsi file. Use a text editor to open this and familiarize yourself with the structure. See .tsi file format at the end of this document for more information about the file format. You can also use pymol or paraview to visualize the structure (see Visualizing .tsi or .q files).
+Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bring you simple cases to showcase the different features incorporated in the program. A full local version of all tutorials can be downloaded [here](link).
 
-The first step in backmapping any TS file to a CG structure is to increase the number of vertices using a pointillism operation (done by PLM). In the same step we also generate the two monolayers. 
+- **Tutorial 1**
+Tutorial 1 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a single lipid type.
 
-Path_to_TS2CG/PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4 
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial1]]
 
-In the pointvisualization_data folder, you will find gromacs compatible structure files (.gro) for the upper and lower monolayer including a topology file (.top) each as well as paraview compatible .vtu files for both monolayers. You can have a look at the created points using vmd or paraview. 
+- **Tutorial 2**
+Tutorial 2 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a mixed lipids.
 
-The second step to create a vesicle is two place lipids on the generated points using PCG. For this you need to write a .str file defining the lipid composition of both monolayers. Using any text editor, create an input.str file and write the following text in it:
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial2]]
 
-[Lipids List]
-Domain      0
-POPC     1     1     0.64
-End
+- **Tutorial 3**
+Tutorial 3 showcases the functionality of PLM and PCG to create a simple membrane vesicle. This time around, the input is explained in more detail to create different domains and place lipids accordingly.
 
-This implies that your system should contain only one lipid domain with POPC in both monolayers using an area per lipid (APL) for POPC of 0.64. To know more about the .str file format and other options see the [User Manual](https://github.com/marrink-lab/TS2CG1.1).
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial3]]
 
-The other thing we need is a lipid structure file (.LIB). This file simply defines the lipid connectivity for placing the lipid beads on the previously generated points. Making this file is easy but might be time consuming for many different lipids. (See the [User Manual](https://github.com/marrink-lab/TS2CG1.1) for the exact file format). Luckily, we already have a file that contains all Martini3 lipids called Martini3.LIB, you can find it in the files folder.
+- **Tutorial 4**
+Tutorial 4 showcases the functionality of PLM and PCG to create a simple membrane vesicle and add trans-membrane proteins. The inclusions section of the input is explained.
 
-Using these two files now you can execute PCG:
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial4]]
 
-Path_to_TS2CG/PCG -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout system
+- **Tutorial 5**
+Tutorial 5 showcases the functionality of PLM and PCG to insert domains around protein inclusions to fine tune the lipid composition around an inserted protein. Additionally, the python manipulation tool DAI is showcased to change the domains around the inclusions.
 
-The outputs are system.gro and system.top:
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial5]]
+
+- **Tutorial 6**
+Tutorial 6 shows the functionality of PCG to create a fixed shape without the need of PLM and an input tsi file.
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial6]]
+
+- **Tutorial 7**
+Tutorial 7 uses the interplay between running PCG, DOP, and again PCG to create a fixed shape membrane and place lipids according to a curvature preference.
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial7]]
+
+- **Tutorial 8**
+Tutorial 8 uses the INU manipulation tool to change the number of inclusions after the fact starting from a membrane vesicle with inclusions as interpreted by PLM.
+
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial8]]
+
+- **Tutorial 9**
+Tutorial 9 uses the PUC class for a specialized and custom modification of the domains to place lipids. The tutorial explains the loading of the point folder into the python object in a jupyter-like framework. This is a more advanced tutorial and basic knowledge of jupyter and python is required.
+
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial9]]
+
+- **Tutorial 10**
+Tutorial 10 highlights an example workflow of simulating a fixed shape membrane in gromacs and showcases the SOL tool to solvate the system. A full example workflow including minimization, equilibration and a short production simulation is shown.
 
 
-Creating vesicles like shown above is straightforward however running them is not so simple. Here we used the assumption that POPC has the same area per lipid in both leaflets which is unfortunately not true for small vesicles due to the highly curved nature of the leaflets. To account for the curvature effect we have to allow the vesicle to equilibrate both water content and number of lipids in each leaflet. The easiest way to do this is by creating water pores for equilibration and closing theses pores in a step-wise manner. You can find a script called run_vesicle.sh in the files folder, which will create a POPC vesicle with 4 nm pores along each dimension. The vesicle will also be filled with water, energy minimized and equilibrated, thereby gradually closing the water pores. Note: We use MDAnalysis to create a position restraints file which is need to keep the lipid tails out of the pores.
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial10]]
 
- 
-## Tutorial 2
+- **Tutorial 11**
+The final tutorial 11 shows an example workflow of simulating a membrane vesicle in gromacs and solvating it with SOL. The tutorial also contains the workflow to balance solvent on the inside and outside of the vesicle.
+
+
+The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial11]]
