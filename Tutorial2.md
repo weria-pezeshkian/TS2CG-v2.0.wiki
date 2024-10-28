@@ -25,7 +25,7 @@ In the **pointvisualization_data** folder, you will find GROMACS-compatible stru
 
 At this point, Tutorial 2 diverges from tutorial 1.
 
-## Tutorial 2:
+## Tutorial 2: Creating Lipid Mixture
 
 The second step in creating a vesicle is to place lipids on the generated points using **PCG**. To do this, you'll need to create a **.str** file that defines the lipid composition for both monolayers. Using any text editor, create an **input.str** file and include the following content: 
 
