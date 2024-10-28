@@ -3,56 +3,67 @@
 Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bring you simple cases to showcase the different features incorporated in the program. A full local version of all tutorials can be downloaded [here](link).
 
 - **Tutorial 1**
+
 Tutorial 1 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a single lipid type.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial1]]
 
 - **Tutorial 2**
+
 Tutorial 2 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a mixed lipids.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial2]]
 
 - **Tutorial 3**
+
 Tutorial 3 showcases the functionality of PLM and PCG to create a simple membrane vesicle. This time around, the input is explained in more detail to create different domains and place lipids accordingly.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial3]]
 
 - **Tutorial 4**
+
 Tutorial 4 showcases the functionality of PLM and PCG to create a simple membrane vesicle and add trans-membrane proteins. The inclusions section of the input is explained.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial4]]
 
 - **Tutorial 5**
+
 Tutorial 5 showcases the functionality of PLM and PCG to insert domains around protein inclusions to fine tune the lipid composition around an inserted protein. Additionally, the python manipulation tool DAI is showcased to change the domains around the inclusions.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial5]]
 
 - **Tutorial 6**
+
 Tutorial 6 shows the functionality of PCG to create a fixed shape without the need of PLM and an input tsi file.
+
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial6]]
 
 - **Tutorial 7**
+
 Tutorial 7 uses the interplay between running PCG, DOP, and again PCG to create a fixed shape membrane and place lipids according to a curvature preference.
+
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial7]]
 
 - **Tutorial 8**
+
 Tutorial 8 uses the INU manipulation tool to change the number of inclusions after the fact starting from a membrane vesicle with inclusions as interpreted by PLM.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial8]]
 
 - **Tutorial 9**
+
 Tutorial 9 uses the PUC class for a specialized and custom modification of the domains to place lipids. The tutorial explains the loading of the point folder into the python object in a jupyter-like framework. This is a more advanced tutorial and basic knowledge of jupyter and python is required.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial9]]
 
 - **Tutorial 10**
-Tutorial 10 highlights an example workflow of simulating a fixed shape membrane in gromacs and showcases the SOL tool to solvate the system. A full example workflow including minimization, equilibration and a short production simulation is shown.
 
+Tutorial 10 highlights an example workflow of simulating a fixed shape membrane in gromacs and showcases the SOL tool to solvate the system. A full example workflow including minimization, equilibration and a short production simulation is shown.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial10]]
 
 - **Tutorial 11**
-The final tutorial 11 shows an example workflow of simulating a membrane vesicle in gromacs and solvating it with SOL. The tutorial also contains the workflow to balance solvent on the inside and outside of the vesicle.
 
+The final tutorial 11 shows an example workflow of simulating a membrane vesicle in gromacs and solvating it with SOL. The tutorial also contains the workflow to balance solvent on the inside and outside of the vesicle.
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [[Tutorial11]]
