@@ -19,7 +19,7 @@ TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4    4    4
 This command reads the **.tsi** file and extends the structure based on the specified rescaling factors (Note: in the previous version, the rescalefactor had only one value). The output consists of two folders:
 
 1. A folder containing visualization files (pointvisualization_data).
-2.A folder that can be read by the CG Membrane Builder (PCG) script (further details provided in the following)
+2. A folder that can be read by the CG Membrane Builder (PCG) script (further details provided in the following)
 
 In the **pointvisualization_data** folder, you will find GROMACS-compatible structure files (.gro) for both the upper and lower monolayers, along with their respective topology files (.top). Additionally, you will find files compatible with common visualization software like ParaView and VMD.
 
