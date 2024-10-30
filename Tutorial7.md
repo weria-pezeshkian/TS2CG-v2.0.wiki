@@ -94,5 +94,5 @@ You should now have obtained **output.top** and **output.gro**. The latter can b
 
 A script named **run_tut7.sh** is available in the tut7 folder. This script will generate a mixed membrane of POPC and CDL0. The membrane will be curved and CDL0 will be placed in the negatively curved regions. The script will run the TS2CG output using GROMACS. 
 
-1.	Energy Minimization without Solvent: Conduct a standard energy minimization, exluding solvent from the system. 
-2.	Short Equilibration without Solvent: Run a brief equilibration step without solvent.  
+1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, exluding solvent from the system. 
+2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.  
