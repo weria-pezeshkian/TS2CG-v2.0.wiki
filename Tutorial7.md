@@ -79,13 +79,17 @@ TS2CG PCG -dts point -str One_D_Fourier_DOP.str -LLIB Martini3.LIB
 You should now have obtained **output.top** and **output.gro**. The latter can be visualized using VMD or your preferred visualization software. The CDL0s should now be placed where the curvature is negative as visualized picture below for reference where CDL0 is represented by the magenta color. 
 
 > ---
-> NOTE: 
+> **NOTE:**
+> 
 > Finding a good C0 value is a matter of trial and error. When you move on to your own systems test various C0 and in combination with different values of k until you obtain the aspired outcome. Furthermore, if you wish to compare different outcomes remember to change the name of the new .str, output.gro and output.top since TS2CG DOP will overwrite them otherwise. 
+>
 > ---
 
 > ---
-> NOTE: 
+> **NOTE:**
+> 
 > A negative C0 will make Equation 1 negative for CDL0 instructing PCG to place CDL0 in the negatively curved regions, which is enhanced by a k-value of 10. Whereas a positive C0 will do the opposite for POPC, in this case. 
+>
 > ---
 
 A script named **run_tut7.sh** is available in the tut7 folder. This script will generate a mixed membrane of POPC and CDL0. The membrane will be curved and CDL0 will be placed in the negatively curved regions. The script will run the TS2CG output using GROMACS. 
