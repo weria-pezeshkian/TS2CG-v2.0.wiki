@@ -81,7 +81,7 @@ You should now have obtained **output.top** and **output.gro**. The latter can b
 > ---
 > **NOTE:**
 > 
-> Finding a good C0 value is a matter of trial and error. When you move on to your own systems test various C0 and in combination with different values of k until you obtain the aspired outcome. Furthermore, if you wish to compare different outcomes remember to change the name of the new .str, output.gro and output.top since TS2CG DOP will overwrite them otherwise. 
+> Finding a good $C_0$ value is a matter of trial and error or more rigorous studies into the distribution of lipids in a membrane. When you move on to your own systems test various $C_0$ and in combination with different values of $k$ until you obtain the aspired outcome. Furthermore, if you wish to compare different outcomes remember to change the name of the new **.str**, **output.gro** and **output.top** since TS2CG DOP will overwrite them otherwise. 
 >
 > ---
 
