@@ -84,6 +84,7 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 
+
 ![tut3-1](https://github.com/user-attachments/assets/27f33d8f-2834-42ae-8656-7aef03a031f3)
 **Fig. 3-1.** Initial structure of the created vesicle with POPC/DOPC/POPE domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
