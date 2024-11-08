@@ -6,19 +6,19 @@ In the **.str** file, shape information is defined as follows to create differen
 ```
 Cylinder                                     1D Fourier Shape
 [Shape Data]                                 [Shape Data]
-ShapeType    Cylinder                         ShapeType    1D_PBC_Fourier 
-Box    40    40    40                         Box    30    10    20
-Density      2                                Density      3     1
-Thickness    4                                Thickness    4     
-Radius       12                               WallRange    0     1    0    1  
-End                                           Mode         1.5   1    0
-                                              Mode         2.5   2    0  
+ShapeType    Cylinder                        ShapeType    1D_PBC_Fourier 
+Box    40    40    40                        Box    30    10    20
+Density      2                               Density      3     1
+Thickness    4                               Thickness    4     
+Radius       12                              WallRange    0     1    0    1  
+End                                          Mode         1.5   1    0
+                                             Mode         2.5   2    0  
 
 Sphere                                       Flat
 [Shape Data]                                 [Shape Data]
 ShapeType    Sphere                          ShapeType    Flat         
-Box    40    40    40                        Box    40    40     40
-Density      2                               Density      2      2
+Box    40    40    40                        Box    40    40    40
+Density      2                               Density      2     2
 Thickness    4                               Thickness    4  
 WallDensity  1      1                        WallRange    0     1    0    1
 DL           0.2                             End
@@ -29,6 +29,7 @@ End                                  
 **Note**: While the shape type must be specified, the other options are optional. You can use default values for the remaining parameters.
 
 **6-1. 1D Fourier shape POPC bilayer**
+
 To create a 1D Fourier shape POPC bilayer, you can use the following **.str** file as an example:
 
 ```
@@ -80,6 +81,7 @@ In the tutorial folder, there is a script named **run_tut6_1.sh**. This script g
 **Fig. 6-1.** Initial structure of the 1D Fourier-shaped POPC membrane (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 **6-2. Creating the Wall:**
+
 To generate wall beads, include the following flags in the PCG command line:
 
 ```
