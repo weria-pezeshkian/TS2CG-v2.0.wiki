@@ -126,7 +126,8 @@ TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout syst
 This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial (**run_tut3_2.sh**). 
 
 
-![tut3-2](https://github.com/user-attachments/assets/d5a04cfd-8b08-4953-87a1-91ce71be9a2e)
+
 **Fig. 3-2.** Initial structure of the created vesicle with POPC/DOPC/POPE circular domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
+![tut3-2-2](https://github.com/user-attachments/assets/1ddcc87f-d9da-4310-bd24-48cfaf0fbf3a)
