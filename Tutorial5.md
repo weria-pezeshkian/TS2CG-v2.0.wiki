@@ -41,6 +41,44 @@ For example, the line for vertex 5 should look like this after adding the lipid 
 ``
 5     22.0396876425     23.6080597437     26.8858740866    1
 ``
+---
+>  **NOTE**
+>
+>  In this tutorial, **protein2** (**P2.gro**) represents VDAC1, or voltage-dependent anion channel 1, which is 
+a pore-forming protein. For proteins like this, we need to ensure that lipid molecules do not occupy the space within the channel pore. To achieve this, we will add an exclusion section to the **.tsi** file. 
+>  
+>  Now, open the **Sphere.tsi** file in a text editor, and add the exclusion section at the end of the file. Since there is only one **protein2** in the system that should be free of lipids, write **1** in front of the exclusion line.
+>  
+>  For each pore that you want to create, you will need to provide three values:
+>  
+>  1. **Pore Index**: Start from **0**.
+>  2. **Vertex Index**: The index of the vertex where we want to remove the points
+>  3. **Pore Radius**: This is the radius of the pore that we want to create around the specified vertex.
+ The exclusion section of the **Sphere.tsi** file should look like this:
+>  
+>  ```
+>  exclusion    1
+>  0     30     1
+>  ```
+---
+
+To complete the setup, follow these steps:
+	1.	Update Protein Names in .gro Files:
+	◦	Open P1.gro and P2.gro from the files folder.
+	◦	Change the first line in each file to match the desired protein names: protein1 for P1.gro and protein2 for P2.gro.
+	2.	Include Protein Files in the input.str:
+	◦	Add the names of the .gro files for each protein at the top of the input.str file, within the [Protein List] section.
+	◦	Define the proteins by adding information on their placement.
+	3.	Defining Proteins in input.str:
+	◦	The [Protein List] section begins and ends with header and footer lines to mark the section.
+	◦	Each unique protein should have a line with three main pieces of information:
+	1.	Protein Name: This should match the name in the .gro file (e.g., protein1, protein2).
+	2.	Protein Type ID: Matches the ID specified for the protein in the inclusion section of the .tsi file.
+	3.	Position Shift: Specifies the offset of the protein in the normal direction relative to the membrane surface.
+	◦	The remaining three numbers on each line are placeholders and are not used in the current approach.
+	4.	Modify the Lipid Section:
+	◦	In the [Lipids List] section, specify each lipid domain, the lipid type, and the associated properties as shown in the example below.
+Here’s the final format of the input.str file:
 
 
 
@@ -48,7 +86,6 @@ For example, the line for vertex 5 should look like this after adding the lipid 
 
 
 
-Now, open **P1.gro** and **P2.gro** from the **files** folder and change the first line to reflect the names of the proteins: **protein1** and **protein2**. These files should be included at the top of your input.str file as follows:
 
 ```
 include P1.gro 
