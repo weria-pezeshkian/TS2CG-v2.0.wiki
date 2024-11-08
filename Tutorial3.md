@@ -83,7 +83,7 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
-
+![tut3-1](https://github.com/user-attachments/assets/27f33d8f-2834-42ae-8656-7aef03a031f3)
 
 
 
@@ -92,7 +92,7 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 An alternate approach to place circular domains at certain positions is provided with the DAI tool. Consider **Sphere2.tsi**, which is an exact copy of the original **Sphere.tsi**.
 
 Use **Sphere2.tsi** without adding any
-![tut3-1](https://github.com/user-attachments/assets/27f33d8f-2834-42ae-8656-7aef03a031f3)
+
  lipid domains and execute PLM with the following command:
 
 ```
