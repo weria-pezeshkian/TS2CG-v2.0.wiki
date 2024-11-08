@@ -77,7 +77,7 @@ This will produce the following topology file:
      POPE  100     
 ```
 
-You can find a script named **run_tut3_1.sh** in the **tut3** folder. This script will generate a mixed POPC/DOPC/POPE vesicle with three domains and run the TS2CG outputs using GROMACS. It includes the following steps:
+You can find a script named **run_tut3_1.sh** in the tutorial files. This script will generate a mixed POPC/DOPC/POPE vesicle with three domains and run the TS2CG outputs using GROMACS. It includes the following steps:
 
 1. **Energy Minimization with Softcore Potential**: Perform a short, 100-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
