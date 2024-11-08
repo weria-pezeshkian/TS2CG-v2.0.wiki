@@ -33,16 +33,16 @@ inclusion        3
 >
 >  In this tutorial, **protein2** (**P2.gro**) represents VDAC1, or voltage-dependent anion channel 1, which is 
 a pore-forming protein. For proteins like this, we need to ensure that lipid molecules do not occupy the space within the channel pore. To achieve this, we will add an exclusion section to the **.tsi** file. 
-
+>  
 >  Now, open the **Sphere.tsi** file in a text editor, and add the exclusion section at the end of the file. Since there is only one **protein2** in the system that should be free of lipids, write **1** in front of the exclusion line.
-
+>  
 >  For each pore that you want to create, you will need to provide three values:
-
+>  
 >  1. **Pore Index**: Start from **0**.
 >  2. **Vertex Index**: The index of the vertex where we want to remove the points
 >  3. **Pore Radius**: This is the radius of the pore that we want to create around the specified vertex.
  The exclusion section of the **Sphere.tsi** file should look like this:
-
+>  
 >  ```
 >  exclusion    1
 >  0     30     1
