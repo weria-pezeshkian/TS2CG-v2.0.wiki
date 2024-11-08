@@ -76,18 +76,14 @@ To complete the setup, follow these steps:
 3. Defining Proteins in **input.str**:
 	 * The [Protein List] section begins and ends with header and footer lines to mark the section.
 	 * Each unique protein should have a line with three main pieces of information:
-
 	        1. **Protein Name**: This should match the name in the **.gro** file (e.g., protein1, protein2).
 	        2. **Protein Type ID**: Matches the ID specified for the protein in the inclusion section of the **.tsi** file.
 	        3. **Position Shift**: Specifies the offset of the protein in the normal direction relative to the membrane surface.
 
 	 * The remaining three numbers on each line are placeholders and are not used in the current approach.
 
-	4. Modify the Lipid Section:
-
-	      * In the [Lipids List] section, specify each lipid domain, the lipid type, and the associated properties as shown in the example below.
-
-
+4. Modify the Lipid Section:
+	 * In the [Lipids List] section, specify each lipid domain, the lipid type, and the associated properties as shown in the example below.
 
 Here’s the final format of the **input.str** file:
 
