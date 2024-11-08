@@ -65,8 +65,8 @@ a pore-forming protein. For proteins like this, we need to ensure that lipid mol
 
 To complete the setup, follow these steps:
 
-        1. Update Protein Names in **.gro** Files:
-	        * Open **P1.gro** and **P2.gro** from the files folder.
+1. Update Protein Names in **.gro** Files:
+	  * Open **P1.gro** and **P2.gro** from the files folder.
 		* Change the first line in each file to match the desired protein names: **protein1** for **P1.gro** and **protein2** for **P2.gro**.
 
 	2. Include Protein Files in the input.str:
@@ -91,6 +91,8 @@ To complete the setup, follow these steps:
 	4. Modify the Lipid Section:
 
 	      * In the [Lipids List] section, specify each lipid domain, the lipid type, and the associated properties as shown in the example below.
+
+
 
 Here’s the final format of the **input.str** file:
 
