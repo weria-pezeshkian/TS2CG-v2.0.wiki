@@ -68,7 +68,7 @@ Here’s an example of what **system.top** looks like:
  ;  in the lower monolayer 
      POPC  585      
 ```
-In the tutorial folder, there is a script named **run_tut6_1.sh**. This script generates a 1D Fourier-shaped POPC membrane and runs the TS2CG outputs using GROMACS with the following steps:
+In the tutorial files, there is a script named **run_tut6_1.sh**. This script generates a 1D Fourier-shaped POPC membrane and runs the TS2CG outputs using GROMACS with the following steps:
 
 1. **Energy Minimization with Softcore Potential**: Perform a short, 100-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
 
