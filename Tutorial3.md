@@ -88,44 +88,44 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 **Fig. 3-1.** Initial structure of the created vesicle with POPC/DOPC/POPE domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
+### 3-2. Automatized Circular Domains:
 
-### Automatized circular domains:
+An alternate approach to place circular domains at certain positions is provided with the **DAI** tool. Consider **Sphere_2.tsi**, which is an exact copy of the original **Sphere.tsi**.
 
-An alternate approach to place circular domains at certain positions is provided with the DAI tool. Consider **Sphere2.tsi**, which is an exact copy of the original **Sphere.tsi**.
-
-Use **Sphere2.tsi** without adding any
-
- lipid domains and execute PLM with the following command:
+Use **Sphere_2.tsi** without adding any lipid domains and execute **PLM** with the following command:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4   4   4
+TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8 -rescalefactor 4   4   4
 ```
+Next, identify the beads on which you want to create lipid domains. In this example, point [5, 22] is selected for domain 1 and point [30] for domain 2, while all other points remain in domain 0. 
 
-Next, choose the lines to add a circular domain. Here, we chose the points 4152, 6642 and 4398. We will select domain 1 for point 4152 and 6642 and domain 2 for 4398. The rest will remain domain 0.
-
-To place a circular lipid domain with domain ID 1 and a radius of 6 around points [4152, 6642], execute the following commands:
-
-```
-TS2CG DAI -p point -r 6 -d 1 -dummy 4152, 6642
-```
-
-r gives the radius of the circle around the points and d tells the DAI program to populate it with domain 1. Analogously, the program is called for domain 2.
+To create a circular lipid domain with domain ID 1 and a radius of 4 around points [5, 22], execute the following command:
 
 ```
-TS2CG DAI -p point -r 4.5 -d 2 -dummy 4398
+TS2CG DAI -p point -r 4 -d 1 -dummy 5, 22
 ```
 
-This will update the point folder and place a circular domain with domain ID 2 a radius of 4.5 around point 4398.
+r specifies the radius of the circular domain around the points, and d tells the DAI program to populate it with domain 1.
 
+Similarly, to create a circular domain for domain 2:
+
+```
+TS2CG DAI -p point -r 5 -d 2 -dummy 30
+```
+This will update the point folder and place a circular domain with domain ID 2 a radius of 5 around point 30.
 Note, that if the circle for domain 2 overlaps a circle for domain 1, it will here overwrite the domain 1.
 
-After defining the domains, place the lipids using the .str file with the following command:
+After defining the domains, place the lipids using the **.str** file with the following command:
 
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system
 ```
 
-This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial.
+This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial (**run_tut3_2.sh**). 
 
+
+![tut3-2](https://github.com/user-attachments/assets/d5a04cfd-8b08-4953-87a1-91ce71be9a2e)
+
+**Fig. 3-2.** Initial structure of the created vesicle with POPC/DOPC/POPE circular domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
