@@ -66,27 +66,22 @@ a pore-forming protein. For proteins like this, we need to ensure that lipid mol
 To complete the setup, follow these steps:
 
 1. Update Protein Names in **.gro** Files:
-	  * Open **P1.gro** and **P2.gro** from the files folder.
-		* Change the first line in each file to match the desired protein names: **protein1** for **P1.gro** and **protein2** for **P2.gro**.
+	* Open **P1.gro** and **P2.gro** from the files folder.
+	* Change the first line in each file to match the desired protein names: **protein1** for **P1.gro** and **protein2** for **P2.gro**.
 
-	2. Include Protein Files in the input.str:
-	        * Add the names of the **.gro** files for each protein at the top of the **input.str** file, within the [Protein List] section.
+2. Include Protein Files in the input.str:
+	 * Add the names of the **.gro** files for each protein at the top of the **input.str** file, within the [Protein List] section.
+	 * Define the proteins by adding information on their placement.
 
-	        * Define the proteins by adding information on their placement.
+3. Defining Proteins in **input.str**:
+	 * The [Protein List] section begins and ends with header and footer lines to mark the section.
+	 * Each unique protein should have a line with three main pieces of information:
 
-	3. Defining Proteins in **input.str**:
+	        1. **Protein Name**: This should match the name in the **.gro** file (e.g., protein1, protein2).
+	        2. **Protein Type ID**: Matches the ID specified for the protein in the inclusion section of the **.tsi** file.
+	        3. **Position Shift**: Specifies the offset of the protein in the normal direction relative to the membrane surface.
 
-	      * The [Protein List] section begins and ends with header and footer lines to mark the section.
-
-	      * Each unique protein should have a line with three main pieces of information:
-
-	             1. **Protein Name**: This should match the name in the **.gro** file (e.g., protein1, protein2).
-
-	             2. **Protein Type ID**: Matches the ID specified for the protein in the inclusion section of the **.tsi** file.
-
-	             3. **Position Shift**: Specifies the offset of the protein in the normal direction relative to the membrane surface.
-
-	      * The remaining three numbers on each line are placeholders and are not used in the current approach.
+	 * The remaining three numbers on each line are placeholders and are not used in the current approach.
 
 	4. Modify the Lipid Section:
 
