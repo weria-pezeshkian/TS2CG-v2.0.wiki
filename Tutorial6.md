@@ -1,2 +1,2 @@
-## 6: Fixed Shapes
+## Tutorial6: Fixed Shapes
 
