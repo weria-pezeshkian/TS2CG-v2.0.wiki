@@ -12,31 +12,31 @@ The files needed for the tutorial can be manually downloaded [here](https://gith
 
 Tutorial 2 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a mixed lipids.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial2).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut2). The instruction chapter can be found [here](Tutorial2).
 
 - **Tutorial 3**
 
 Tutorial 3 showcases the functionality of PLM and PCG to create a simple membrane vesicle. This time around, the input is explained in more detail to create different domains and place lipids accordingly.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial3).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut3). The instruction chapter can be found [here](Tutorial3).
 
 - **Tutorial 4**
 
 Tutorial 4 showcases the functionality of PLM and PCG to create a simple membrane vesicle and add trans-membrane proteins. The inclusions section of the input is explained.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial4).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut4). The instruction chapter can be found [here](Tutorial4).
 
 - **Tutorial 5**
 
 Tutorial 5 showcases the functionality of PLM and PCG to insert domains around protein inclusions to fine tune the lipid composition around an inserted protein. Additionally, the python manipulation tool DAI is showcased to change the domains around the inclusions.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial5).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut5). The instruction chapter can be found [here](Tutorial5).
 
 - **Tutorial 6**
 
 Tutorial 6 shows the functionality of PCG to create a fixed shape without the need of PLM and an input tsi file.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial6).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut6). The instruction chapter can be found [here](Tutorial6).
 
 - **Tutorial 7**
 
