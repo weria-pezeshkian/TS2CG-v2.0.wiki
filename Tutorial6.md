@@ -4,7 +4,7 @@
 In the **.str** file, shape information is defined as follows to create different structures.
 
 ```
-Cylinder                                     1D Fourier Shape
+**Cylinder**                                     1D Fourier Shape
 [Shape Data]                                 [Shape Data]
 ShapeType    Cylinder                         ShapeType    1D_PBC_Fourier 
 Box    40    40    40                         Box    30    10    20
