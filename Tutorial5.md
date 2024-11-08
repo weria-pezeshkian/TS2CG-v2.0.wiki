@@ -122,9 +122,9 @@ TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout syst
 ```
 You can find a script named **run_tut5_1.sh** in the tutorial folder. This script will generate a vesicle with three lipid domains (POPC, DOPC, and POPE) and three proteins. Each of the three proteins is positioned within a specific lipid domain. It will also run the TS2CG outputs in GROMACS, following these steps:
 
-	1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
+1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 
-        2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
+2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 ![tut5-1](https://github.com/user-attachments/assets/a3cbaee9-b0d9-4837-aad3-08e5bad2574b)
 
