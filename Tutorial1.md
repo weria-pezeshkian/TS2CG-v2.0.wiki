@@ -1,5 +1,6 @@
 ## Tutorial 1: Creating a Simple Vesicle
 
+HI!
 This tutorial will create a vesicle using a simple TS file (sphere). We chose this shape because it is small and can be easily run on your local machines. However, the same method applies to other TS files as well.
 
 Start by selecting the **Sphere.tsi** file. Open it with a text editor to familiarize yourself with its structure. The **.tsi** file is an output file from DTS (Discrete Triangulation Simulation). It contains structural data about the simulation, including information on vertices, triangles, and the positions of proteins or other molecules. Specifically, the file includes:
