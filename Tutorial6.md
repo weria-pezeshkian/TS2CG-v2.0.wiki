@@ -80,7 +80,7 @@ In the tutorial folder, there is a script named **run_tut6_1.sh**. This script g
 ![tut6-1](https://github.com/user-attachments/assets/d3508cfe-d773-4551-bc08-a7be6941e48b)
 **Fig. 6-1.** Initial structure of the 1D Fourier-shaped POPC membrane (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
-**6-2. Creating the Wall:**
+**6-2. Creating the Wall**
 
 To generate wall beads, include the following flags in the PCG command line:
 
