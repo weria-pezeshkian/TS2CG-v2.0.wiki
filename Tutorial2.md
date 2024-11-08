@@ -37,7 +37,7 @@ The **PCG** tool places lipids on the generated points, producing two output fil
      DOPC  1893     
 ```
 
-You can find a script named **run_tut2.sh** in the **tut2** folder. This script will generate a mixed POPC/DOPC vesicle and run the TS2CG outputs using GROMACS, following the steps below:
+You can find a script named **run_tut2.sh** in the tutorial files. This script will generate a mixed POPC/DOPC vesicle and run the TS2CG outputs using GROMACS, following the steps below:
 1. **Energy Minimization with Softcore Potential**: Perform a short, 100-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
