@@ -31,7 +31,8 @@ inclusion        3
 ---
 >  **NOTE**
 >
->  In this tutorial, **protein2** (**P2.gro**) represents VDAC1, or voltage-dependent anion channel 1, which is a pore-forming protein. For proteins like this, we need to ensure that lipid molecules do not occupy the space within the channel pore. To achieve this, we will add an exclusion section to the **.tsi** file. 
+>  In this tutorial, **protein2** (**P2.gro**) represents VDAC1, or voltage-dependent anion channel 1, which is 
+a pore-forming protein. For proteins like this, we need to ensure that lipid molecules do not occupy the space within the channel pore. To achieve this, we will add an exclusion section to the **.tsi** file. 
 
 Now, open the **Sphere.tsi** file in a text editor, and add the exclusion section at the end of the file. Since there is only one **protein2** in the system that should be free of lipids, write **1** in front of the exclusion line.
 
@@ -46,6 +47,8 @@ For each pore that you want to create, you will need to provide three values:
 exclusion    1
 0     30     1
 ```
+***
+
 ---
 
 Now, open **P1.gro** and **P2.gro** from the **files** folder and change the first line to reflect the names of the proteins: **protein1** and **protein2**. These files should be included at the top of your input.str file as follows:
@@ -110,3 +113,4 @@ A script named **run_tut4.sh** is available in the **tut4** folder. This script 
 ***
 ![tut4](https://github.com/user-attachments/assets/25acfd75-5eaa-4fe5-a2a6-45dd34b6b046)
 **Fig. 4.** Initial structure of the created POPC vesicle containing three proteins (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
+> 
