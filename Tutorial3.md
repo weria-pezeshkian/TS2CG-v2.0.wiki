@@ -6,8 +6,9 @@ To create a membrane containing two or more distinct lipid domains, we need to m
 
 First, we’ll manually update the **.tsi** file. Open the **Sphere.tsi** file as a text file and make the following domain changes:
 
-*      Change lines 48, 112, 113, 117, and 124 to domain 1.
-*      Change lines 45, 74, 81, and 82 to domain 2.
+* Change lines 48, 112, 113, 117, and 124 to domain 1.
+
+* Change lines 45, 74, 81, and 82 to domain 2.
 
 Here’s an example of a line from **Sphere.tsi** with the domain information added:
 
