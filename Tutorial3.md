@@ -1,10 +1,15 @@
 ## Tutorial 3: Membrane Domains
 
-To create a membrane containing two or more distinct lipid domains, we need to modify the .tsi file. These changes can be made either manually or with the routines supplied in the PointUpdaterClass (PUC). First, we will attempt the manual method, and then use the DAI program in PUC to automatize it.
+To create a membrane containing two or more distinct lipid domains, we need to modify the .tsi file. These changes can be made either manually or with the routines supplied in the **PointUpdaterClass (PUC)**. First, we will attempt the manual method, and then use the **DAI** program in **PUC** to automatize it.
 
-### Manual way:
+### 3-1. Manual Method:
 
-Consider the **Sphere.tsi** file and open it as a text file. We will change lines 48, 112, 113, 117, 124 to domain 1, and the lines 45, 74, 81, 82 to domain 2. For instance, the following line is taken from **Sphere.tsi** with the domain added.
+First, we’ll manually update the **.tsi** file. Open the **Sphere.tsi** file as a text file and make the following domain changes:
+
+*      Change lines 48, 112, 113, 117, and 124 to domain 1.
+*      Change lines 45, 74, 81, and 82 to domain 2.
+
+Here’s an example of a line from **Sphere.tsi** with the domain information added:
 
 ```
 45     23.4753129908     28.0982228567     26.6006234584	2
@@ -15,12 +20,13 @@ The remaining lines remain unchanged as an empty domain field will default to do
 ---
 >  **NOTE**
 >
->  Here, the choice of lines appears, of course, rather random. A more hand-picked variant is running
->
+>  The line selections above are somewhat arbitrary. For a more precise choice of lines, you can use the > following command:
+
 > ```
-> TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2   0.2   0.2 -Mashno 0
+> TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
 > ```
->  which will create a down-scaled sphere. Navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (for instance, VMD). Here, you can visualize the lines to choose and then change the appropriate lines in the **extended.tsi** file. Then continue this tutorial with **extended.tsi** instead of **Sphere.tsi**.
+> This command will generate a down-scaled sphere while retaining the original number of vertices (using -Mashno 0) . Next, navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (such as VMD). This will allow you to visualize the structure and identify specific lines to modify.
+> Once you’ve selected the appropriate lines, update the **Sphere.tsi** file by adding the domain ID to the end of each selected line. Then, proceed with the tutorial.
 
 ---
 
