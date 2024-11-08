@@ -1,9 +1,8 @@
 ## Tutorial 1: Creating a Simple Vesicle
 
-HI!
 This tutorial will create a vesicle using a simple TS file (sphere). We chose this shape because it is small and can be easily run on your local machines. However, the same method applies to other TS files as well.
 
-Start by selecting the **Sphere.tsi** file. Open it with a text editor to familiarize yourself with its structure. The **.tsi** file is an output file from DTS (Discrete Triangulation Simulation). It contains structural data about the simulation, including information on vertices, triangles, and the positions of proteins or other molecules. Specifically, the file includes:
+Start by selecting the **Sphere.tsi** file. Open it with a text editor to familiarize yourself with its structure. The **.tsi** file is an output file from DTS (Discrete Triangulation Simulation). It contains structural data about the simulation, including information on vertices, triangles, and the positions of proteins or other molecules. Specifically, the file includes:
 
 1. **Vertices** represent points in space, typically defining the geometry of the simulated system. Each vertex includes its coordinates (x, y, z) and a domain identifier.
 2. **Triangles** define the connections between vertices, forming the surfaces or mesh elements in the simulation. Each triangle references three vertices.
@@ -22,7 +21,7 @@ This command reads the **.tsi** file and extends the structure based on the spec
 1. A folder containing visualization files (pointvisualization_data).
 2. A folder that can be read by the CG Membrane Builder (PCG) script (further details provided in the following)
 
-In the **pointvisualization_data** folder, you will find GROMACS-compatible structure files (.gro) for both the upper and lower monolayers, along with their respective topology files (.top). Additionally, you will find files compatible with common visualization software like ParaView and VMD.
+In the **pointvisualization_data** folder, you will find GROMACS-compatible structure files (**.gro**) for both the upper and lower monolayers, along with their respective topology files (**.top**). Additionally, you will find files compatible with common visualization software like ParaView and VMD.
 
 The second step in creating a vesicle is to place lipids on the generated points using **PCG**. To do this, you'll need to create a **.str** file that defines the lipid composition for both monolayers. Using any text editor, create an **input.str** file and include the following content: 
 
@@ -58,7 +57,7 @@ The outputs will be **system.gro** (the structure file) and **system.top** (the 
      POPC  3876  
 ```
 
-This concludes the TS2CG part of the tutorial. Simulating the created vesicle would be the canonical next step. A script named run_tut1.sh is available with the tutorial files. This script will generate a POPC vesicle and run the TS2CG outputs using GROMACS:
+This concludes the TS2CG part of the tutorial. Simulating the created vesicle would be the canonical next step. A script named **run_tut1.sh** is available with the tutorial files. This script will generate a POPC vesicle and run the TS2CG outputs using GROMACS:
 
 To run the outputs from TS2CG, follow these steps:
 
@@ -66,3 +65,5 @@ To run the outputs from TS2CG, follow these steps:
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
+
+![tut1](https://github.com/user-attachments/assets/4d9da4a9-836c-4ef6-888f-1362ae338f83)
