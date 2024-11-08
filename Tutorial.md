@@ -6,7 +6,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 Tutorial 1 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a single lipid type.
 
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial1).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut1). The instruction chapter can be found [here](Tutorial1).
 
 - **Tutorial 2**
 
