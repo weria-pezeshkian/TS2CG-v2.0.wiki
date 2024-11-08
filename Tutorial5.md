@@ -79,6 +79,9 @@ To complete the setup, follow these steps:
 
 	        1. **Protein Name**: This should match the name in the **.gro** file (e.g., protein1, protein2).
 
+
+
+
 	        2. **Protein Type ID**: Matches the ID specified for the protein in the inclusion section of the **.tsi** file.
 
 	        3. **Position Shift**: Specifies the offset of the protein in the normal direction relative to the membrane surface.
