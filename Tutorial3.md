@@ -6,9 +6,8 @@ To create a membrane containing two or more distinct lipid domains, we need to m
 
 First, we’ll manually update the **.tsi** file. Open the **Sphere.tsi** file as a text file and make the following domain changes:
 
-* Change lines 48, 112, 113, 117, and 124 to domain 1.
-
-* Change lines 45, 74, 81, and 82 to domain 2.
+* Change lines 48, 112, 113, 117, and 124 to domain 1.
+* Change lines 45, 74, 81, and 82 to domain 2.
 
 Here’s an example of a line from **Sphere.tsi** with the domain information added:
 
@@ -22,13 +21,11 @@ The remaining lines remain unchanged as an empty domain field will default to do
 >  **NOTE**
 >
 >  The line selections above are somewhat arbitrary. For a more precise choice of lines, you can use the > following command:
-
 > ```
 > TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
 > ```
 > This command will generate a down-scaled sphere while retaining the original number of vertices (using -Mashno 0) . Next, navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (such as VMD). This will allow you to visualize the structure and identify specific lines to modify.
 > Once you’ve selected the appropriate lines, update the **Sphere.tsi** file by adding the domain ID to the end of each selected line. Then, proceed with the tutorial.
-
 ---
 
 Lastly, modify the **input.str** file to define the lipid composition for each domain:
