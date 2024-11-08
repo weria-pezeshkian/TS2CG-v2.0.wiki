@@ -120,7 +120,7 @@ TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor 4 4 4
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system 
 ```
-You can find a script named **run_tut5_1.sh** in the tutorial folder. This script will generate a vesicle with three lipid domains (POPC, DOPC, and POPE) and three proteins. Each of the three proteins is positioned within a specific lipid domain. It will also run the TS2CG outputs in GROMACS, following these steps:
+You can find a script named **run_tut5_1.sh** in the tutorial files. This script will generate a vesicle with three lipid domains (POPC, DOPC, and POPE) and three proteins. Each of the three proteins is positioned within a specific lipid domain. It will also run the TS2CG outputs in GROMACS, following these steps:
 
 1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 
