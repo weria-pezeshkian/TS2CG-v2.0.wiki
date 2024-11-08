@@ -33,17 +33,16 @@ Lastly, modify the **input.str** file to define the lipid composition for each d
 ```
 [Lipids List]
 Domain   0  
-POPC   1   1   0.64
+POPC     1    1    0.64
 End
 Domain   1  
-DOPC  1   1   0.64
+DOPC     1    1    0.64
 End
 Domain   2  
-POPE   1   1           0.64
+POPE     1    1    0.64
 End
 ```
-
-Next, execute **PLM** and **PCG** using the commands below, as demonstrated in the previous tutorials. This will generate a vesicle with three lipid domains.
+Next, execute **PLM** and **PCG** using the commands below to generate a vesicle with three lipid domains.
 
 ```
 TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4    4    4 
