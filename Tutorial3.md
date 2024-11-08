@@ -85,6 +85,7 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 
 
 
+
 ![tut3-1](https://github.com/user-attachments/assets/27f33d8f-2834-42ae-8656-7aef03a031f3)
 **Fig. 3-1.** Initial structure of the created vesicle with POPC/DOPC/POPE domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
@@ -126,7 +127,6 @@ This will generate the final coarse-grained structure, incorporating the lipid d
 
 
 ![tut3-2](https://github.com/user-attachments/assets/d5a04cfd-8b08-4953-87a1-91ce71be9a2e)
-
 **Fig. 3-2.** Initial structure of the created vesicle with POPC/DOPC/POPE circular domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
