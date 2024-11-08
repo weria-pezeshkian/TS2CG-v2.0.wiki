@@ -82,6 +82,8 @@ To complete the setup, follow these steps:
                 2. **Protein Type ID**: Matches the ID specified for the protein in the inclusion section of the **.tsi** file.
 
                 3. **Position Shift**: Specifies the offset of the protein in the normal direction relative to the membrane surface.
+***
+
 
 	 * The remaining three numbers on each line are placeholders and are not used in the current approach.
 
