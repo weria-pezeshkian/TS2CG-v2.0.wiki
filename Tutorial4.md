@@ -102,7 +102,7 @@ TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor 4 4 4
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system    
 ```
 
-A script named **run_tut4.sh** is available in the **tut4** folder. This script will generate a POPC vesicle containing three proteins (two copies of **protein1** and one copy of **protein2**) and run the TS2CG outputs using GROMACS:
+A script named **run_tut4.sh** is available in the tutorial files. This script will generate a POPC vesicle containing three proteins (two copies of **protein1** and one copy of **protein2**) and run the TS2CG outputs using GROMACS:
 
 1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
