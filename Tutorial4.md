@@ -10,23 +10,29 @@ Start by using the command below to obtain a **.gro** file containing the vertex
 TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2 0.2 0.2 -Mashno 0
 ```
 
-Identify the vertices where you would like to place the proteins. For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
+Identify the vertices where you would like to place the proteins by opening the **Upper.gro** file from the **pointvisualization_data** folder in a visualization software of your choice (such as VMD). For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
 
 Open the **Sphere.tsi** file using a text editor and scroll to the bottom to find the inclusion section. Since we want to add three proteins, change the existing **0** to **3**. On the next line, add the protein information. For each protein, you will need to provide three integer values and two float values:
 
-1. **Protein Index**: This should start from 0.
-2. **Protein Type ID**: Use 1 for protein1 and 2 for protein2 (the ID can be any number, but it must match the one in input.str, as explained below).
+1. **Protein Index**: This should start from **0**.
+2. **Protein Type ID**: Use **1** for **protein1** and **2** for **protein2** (the ID can be any number, but it must match the one in **input.str**, as explained below).
 3. **Vertex Index**: This is the index of the vertex where the protein will be placed.
 4. **Orientation**: The last two numbers represent the orientation of the protein in the local coordinate frame of the vertex; these should be a unit two-dimensional vector.
 
 The inclusion section of the **Sphere.tsi** file should look like this:
 
 ```
-inclusion          3
-0   1     5    0    1
-1   1    22    0    1
-2   2    30    0    1
+inclusion        3
+0   1   5    0   1
+1   1   22   0   1
+2   2   30   0   1
 ```
+
+
+
+
+
+
 
 Now, open **P1.gro** and **P2.gro** from the **files** folder and change the first line to reflect the names of the proteins: **protein1** and **protein2**. These files should be included at the top of your input.str file as follows:
 
