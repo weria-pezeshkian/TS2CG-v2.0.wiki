@@ -1,6 +1,10 @@
 ## 5: Protein with a Specific Domain
 
-### Manual way:
+In this tutorial, we will add two types of proteins to a vesicle and define a specific lipid domain for each protein copy. The proteins are named **P1.gro** and **P2.gro**, which will be referred to as **protein1** and **protein2** for the remainder of this tutorial.
+
+To do this, we need to modify the **.tsi** file either manually or with the routines supplied in the **PointUpdaterClass (PUC)**. First, we will attempt the manual method, and then use the **DAI** program in **PUC** to automatize it.
+
+### 5-1 Manual Method:
 
 First, we need to select vertices for protein placement in the **.tsi** file. Afterward, we will match their corresponding names in the **.gro** file with those in the **.str** file. To achieve this, we will perform some modifications on the **.tsi** and **.str** files. 
 
@@ -10,23 +14,39 @@ Start by using the command below to obtain a **.gro** file containing the vertex
 TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2 0.2 0.2 -Mashno 0
 ```
 
-Identify the vertices where you would like to place the proteins. For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
+Identify the vertices where you would like to place the proteins by opening the **Upper.gro** file (located in the **pointvisualization_data** folder) in a visualization software of your choice, such as VMD. For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
 
 Open the **Sphere.tsi** file using a text editor and scroll to the bottom to find the inclusion section. Since we want to add three proteins, change the existing **0** to **3**. On the next line, add the protein information. For each protein, you will need to provide three integer values and two float values:
 
-1. **Protein Index**: This should start from 0.
-2. **Protein Type ID**: Use 1 for protein1 and 2 for protein2 (the ID can be any number, but it must match the one in input.str, as explained below).
+1. **Protein Index**: This should start from **0**.
+2. **Protein Type ID**: Use **1** for **protein1** and **2** for **protein2** (the ID can be any number, but it must match the one in **input.str**, as explained below).
 3. **Vertex Index**: This is the index of the vertex where the protein will be placed.
 4. **Orientation**: The last two numbers represent the orientation of the protein in the local coordinate frame of the vertex; these should be a unit two-dimensional vector.
 
-The inclusion section of the **Sphere.tsi** file should look like this:
+The inclusion section of the **Sphere.tsi** file should looks as follows:
 
 ```
-inclusion          3
+inclusion      3
 0   1     5    0    1
 1   1    22    0    1
 2   2    30    0    1
 ```
+Now, let’s assign specific lipid domain IDs to the vertices where the proteins are located in the **Sphere.tsi** file. Since each protein at vertices 5, 22, and 30 will be surrounded by a specific lipid type, we need to update these lines with corresponding lipid domain IDs:
+
+* **Vertex 5** and **vertex 22**: Change these lines to **domain 1** to assign the first lipid type.
+* **Vertex 30**: Change this line to **domain 2** to assign the second lipid type.
+
+For example, the line for vertex 5 should look like this after adding the lipid domain ID:
+
+``
+5     22.0396876425     23.6080597437     26.8858740866    1
+``
+
+
+
+
+
+
 
 Now, open **P1.gro** and **P2.gro** from the **files** folder and change the first line to reflect the names of the proteins: **protein1** and **protein2**. These files should be included at the top of your input.str file as follows:
 
