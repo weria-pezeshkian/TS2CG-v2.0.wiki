@@ -67,6 +67,6 @@ To run the outputs from TS2CG, follow these steps:
 
 
 ![tut1](https://github.com/user-attachments/assets/4d9da4a9-836c-4ef6-888f-1362ae338f83)
-> Fig. 1. Initial structure of the created POPC vesicle (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
+Fig. 1. Initial structure of the created POPC vesicle (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
