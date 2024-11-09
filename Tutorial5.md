@@ -66,14 +66,14 @@ a pore-forming protein. For proteins like this, we need to ensure that lipid mol
 To complete the setup, follow these steps:
 
 1. Update Protein Names in **.gro** Files:
-	* Open **P1.gro** and **P2.gro** from the files folder.
+	* Open **P1.gro** and **P2.gro**.
 	* Change the first line in each file to match the desired protein names: **protein1** for **P1.gro** and **protein2** for **P2.gro**.
 
-2. Include Protein Files in the input.str:
+2. Include Protein Files in the **input.str**:
 	 * Add the names of the **.gro** files for each protein at the top of the **input.str** file, within the [Protein List] section.
 	 * Define the proteins by adding information on their placement.
 
-3. Defining Proteins in **input.str**:
+3. Define the proteins in the **input.str**:
 	 * The [Protein List] section begins and ends with header and footer lines to mark the section.
 	 * Each unique protein should have a line with three main pieces of information:
 
