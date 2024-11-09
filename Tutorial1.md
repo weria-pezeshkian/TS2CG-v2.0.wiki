@@ -57,7 +57,7 @@ The outputs will be **system.gro** (the structure file) and **system.top** (the 
      POPC  3876  
 ```
 
-This concludes the TS2CG part of the tutorial. Simulating the created vesicle would be the canonical next step. A script named **run_tut1.sh** is available with the tutorial files. This script will generate a POPC vesicle and run the TS2CG outputs using GROMACS:
+This concludes the TS2CG part of the tutorial. Simulating the created vesicle would be the canonical next step. A script named **run_tut1.sh** is available in the **tut1** folder. This script will generate a POPC vesicle and run the TS2CG outputs using GROMACS:
 
 To run the outputs from TS2CG, follow these steps:
 
