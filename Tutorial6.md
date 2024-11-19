@@ -87,9 +87,9 @@ To generate wall beads, include the following flags in the PCG command line:
 ```
 -Wall -WallBName WL
 ```
-Note that it is up to you to define how the wall beads interact with the bilayer to maintain its shape. The recommended approach is to create a repulsive Lennard-Jones (LJ) interaction between the wall beads and lipid tail beads while keeping the wall beads invisible to other beads in the system. An example of **.mdp** files can be found in files/mdp/Wall.
-This system can be simulated, as shown in the first part of this tutorial.
-
+In addition to **.top** and **.gro** files, executing **PCG** with the above flag will also generate **Wall.itp** and **wall.pdb** files. 
+Note that it is up to you to define how the wall beads interact with the bilayer to maintain its shape. The recommended approach is to create a repulsive Lennard-Jones (LJ) interaction between the wall beads and lipid tail beads while keeping the wall beads invisible to other beads in the system. 
+This system can be simulated, as shown in the first part of this tutorial. During the  simulations, the wall beads will restrained to their positions, as specidied in the **Wall.itp**.
 
 ![tut6-2](https://github.com/user-attachments/assets/6d291924-3bab-421b-a4ae-3cec9e2ad8a6)
 **Fig. 6-2.** Initial structure of the 1D Fourier-shaped POPC membrane with wall (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
