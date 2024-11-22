@@ -85,8 +85,8 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 
 
 
+![tut3-1](https://github.com/user-attachments/assets/bb2e5ac0-a023-4a9a-84ad-2a8d369390e9)
 
-![tut3-1](https://github.com/user-attachments/assets/27f33d8f-2834-42ae-8656-7aef03a031f3)
 **Fig. 3-1.** Initial structure of the created vesicle with POPC/DOPC/POPE domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
@@ -125,8 +125,9 @@ TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout syst
 
 This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial (**run_tut3_2.sh**). 
 
-![tut3-2-2](https://github.com/user-attachments/assets/1ddcc87f-d9da-4310-bd24-48cfaf0fbf3a)
+![tut3-2](https://github.com/user-attachments/assets/eda07986-044e-411e-9991-411b77ecef71)
 **Fig. 3-2.** Initial structure of the created vesicle with POPC/DOPC/POPE circular domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
+
 
 
 
