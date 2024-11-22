@@ -2,7 +2,9 @@ In this tutorial, we will solvate the 1D Fourier-shaped POPC bilayer obtained fr
 Note: Before solvation, always verify that the box size matches your requirements.
 To perform solvation, execute the following command:
 
+```
 TS2CG SOL -in eq_v.gro -tem ./files/water.gro -o SOL.gro -Rcutoff 0.32
+```
 
 This command generates two output files:
 	•	**SOL.gro**: The solvated structure file.
