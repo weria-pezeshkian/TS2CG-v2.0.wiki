@@ -108,6 +108,7 @@ A script named **run_tut4.sh** is available in the **tut4** folder. This script 
 2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 
-![tut4](https://github.com/user-attachments/assets/25acfd75-5eaa-4fe5-a2a6-45dd34b6b046)
+![tut4](https://github.com/user-attachments/assets/227d143b-00bd-4e71-a009-e7422e116a6b)
+
 **Fig. 4.** Initial structure of the created POPC vesicle containing three proteins (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 > 
