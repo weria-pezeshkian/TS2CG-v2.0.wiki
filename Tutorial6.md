@@ -28,7 +28,7 @@ End                                  
 ```
 **Note**: While the shape type must be specified, the other options are optional. You can use default values for the remaining parameters.
 
-**6-1. 1D Fourier shape POPC bilayer**
+**6-1. 1D Fourier-shaped POPC bilayer**
 
 To create a 1D Fourier shape POPC bilayer, you can use the following **.str** file as an example:
 
