@@ -61,7 +61,7 @@ This concludes the TS2CG part of the tutorial. Simulating the created vesicle wo
 
 To run the outputs from TS2CG, follow these steps:
 
-1. **Energy Minimization with Softcore Potential**: Perform a short, 100-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
+1. **Energy Minimization with Softcore Potential**: Perform a short, 50-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
