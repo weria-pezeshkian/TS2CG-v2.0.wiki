@@ -77,7 +77,8 @@ In the **tut6** folder, there is a script named **run_tut6_1.sh**. This script g
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 
-![tut6-1](https://github.com/user-attachments/assets/e58ccffb-44ff-4f9f-bdb8-e457bd4fcfeb)
+
+![tut6-1](https://github.com/user-attachments/assets/d4e25a72-698d-4572-a718-536cfbe6eeb4)
 
 **Fig. 6-1.** Initial structure of the 1D Fourier-shaped POPC membrane (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
@@ -95,7 +96,7 @@ This system can be simulated using the steps described in the first part of this
 	2.	Defining a freeze group in the **.mdp** file.
 An example **.mdp** file is available in **files/mdp/Wall**. In this tutorial, the second method is used.
 
-![tut6-2](https://github.com/user-attachments/assets/6d291924-3bab-421b-a4ae-3cec9e2ad8a6)
+![tut6-2](https://github.com/user-attachments/assets/366b6971-1587-4425-9796-4b5a0b3938f2)
 **Fig. 6-2.** Initial structure of the 1D Fourier-shaped POPC membrane with wall (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
