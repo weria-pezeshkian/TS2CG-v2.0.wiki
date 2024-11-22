@@ -1,4 +1,4 @@
-## 4: Adding Protein to the Membrane
+## Tutorial 4: Adding Protein to the Membrane
 
 In this tutorial, we will add two types of proteins to a vesicle containing POPC lipids. The proteins are named **P1.gro** and **P2.gro**, which will be referred to as **protein1** and **protein2** for the remainder of this tutorial.
 
