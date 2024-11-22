@@ -87,10 +87,12 @@ To generate wall beads, include the following flags in the PCG command line:
 ```
 -Wall -WallBName WL
 ```
-In addition to **.top** and **.gro** files, executing **PCG** with the above flag will also generate **Wall.itp** and **Wall.pdb** files. 
-Note that it is up to you to define how the wall beads interact with the bilayer to maintain its shape. The recommended approach is to create a repulsive Lennard-Jones (LJ) interaction between the wall beads and lipid tail beads while keeping the wall beads invisible to other beads in the system. 
-This system can be simulated, as shown in the first part of this tutorial. During the simulations, the wall beads will remain fixed in their positions either by using position_restraints (as specified in the **Wall.itp**) or by defining a freeze group in the **.mdp** file. An example **.mdp** file is available in files/mdp/Wall. 
-
+In addition to **.top** and **.gro** files, executing PCG with the above flag will also generate **Wall.itp** and **Wall.pdb** files. 
+Note that it is up to you to to define the interaction between the wall beads and the bilayer to preserve the bilayer's shape. A recommended approach is to implement a repulsive Lennard-Jones (LJ) interaction between the wall beads and the lipid tail beads while ensuring that the wall beads remain invisible to other beads in the system.
+This system can be simulated using the steps described in the first part of this tutorial. During simulations, the wall beads should remain fixed in place. This can be achieved by either:
+	1.	Using position_restraints as specified in the **Wall.itp** file, or
+	2.	Defining a freeze group in the **.mdp** file.
+An example **.mdp** file is available in **files/mdp/Wall**. In this tutorial, the second method is used.
 
 ![tut6-2](https://github.com/user-attachments/assets/6d291924-3bab-421b-a4ae-3cec9e2ad8a6)
 **Fig. 6-2.** Initial structure of the 1D Fourier-shaped POPC membrane with wall (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
