@@ -1,4 +1,4 @@
-## 5: Protein with a Specific Domain
+## Tutorial 5: Protein with a Specific Domain
 
 In this tutorial, we will add two types of proteins to a vesicle and define a specific lipid domain for each protein copy. The proteins are named **P1.gro** and **P2.gro**, which will be referred to as **protein1** and **protein2** for the remainder of this tutorial.
 
