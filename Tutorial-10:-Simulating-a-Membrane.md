@@ -7,14 +7,15 @@ TS2CG SOL -in eq_v.gro -tem ./files/water.gro -o SOL.gro -Rcutoff 0.32
 ```
 
 This command generates two output files:
-	•	**SOL.gro**: The solvated structure file.
-	•	**info.text**: Details the number of water beads to add to the topology file.
+
+	* **SOL.gro**: The solvated structure file.
+	* **info.text**: Details the number of water beads to add to the topology file.
 After this step, the system is ready for further simulation or analysis.
 
 A script named **run_tut10_1.sh** is provided to automate the solvation of the 1D Fourier-shaped POPC membrane and the subsequent simulations using **GROMACS**. The script follows these steps:
-	1.	Standard energy minimization
-	2.	Equilibration (with lipid head groups restrained during the first two steps)
-	3.	Production run
+	1. Standard energy minimization
+	2. Equilibration (with lipid head groups restrained during the first two steps)
+	3. Production run
 Upon completing the production run, you will observe that the system transitions into a flat bilayer, as expected. This is where introducing a “Wall,” as discussed in the second part of Tutorial 6, becomes useful.
 
 To proceed, use **SOL** again to solvate the equilibrated (in vacuum) 1D Fourier-shaped POPC bilayer with a wall. You will need the **eq_v.gro**, **system_2.top**, and **Wall.itp** files from the second part of Tutorial 6. After solvation, simulate the system using **GROMACS**, following the same steps as above. For the energy minimization and equilibration steps, the wall beads should be restrained.
