@@ -5,11 +5,9 @@ To perform solvation, execute the following command:
 ```
 TS2CG SOL -in eq_v.gro -tem ./files/water.gro -o SOL.gro -Rcutoff 0.32
 ```
-
 This command generates two output files:
-
-	* **SOL.gro**: The solvated structure file.
-	* **info.text**: Details the number of water beads to add to the topology file.
+* **SOL.gro**: The solvated structure file.
+* **info.text**: Details the number of water beads to add to the topology file.
 After this step, the system is ready for further simulation or analysis.
 
 A script named **run_tut10_1.sh** is provided to automate the solvation of the 1D Fourier-shaped POPC membrane and the subsequent simulations using **GROMACS**. The script follows these steps:
