@@ -62,7 +62,7 @@ Tutorial 10 highlights an example workflow of simulating a fixed shape membrane 
 
 The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial10).
 
-- **Tutorial 11**
+- **Tutorial 11: Simulating a Vesicle**
 
 The final tutorial 11 shows an example workflow of simulating a membrane vesicle in gromacs and solvating it with SOL. The tutorial also contains the workflow to balance solvent on the inside and outside of the vesicle.
 
