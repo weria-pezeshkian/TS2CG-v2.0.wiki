@@ -66,8 +66,9 @@ To run the outputs from TS2CG, follow these steps:
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 
-![tut1](https://github.com/user-attachments/assets/ac669cbe-6c27-48c4-a269-0e4b5dba316c)
+![tut1](https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b)
 **Fig. 1.** Initial structure of the created POPC vesicle (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
+
 
 
 
