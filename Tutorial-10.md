@@ -17,7 +17,11 @@ A script named **run_tut10_1.sh** is provided to automate the solvation of the 1
 1. Standard energy minimization
 2. Equilibration (with lipid head groups restrained during the first two steps)
 3. Production run
+
+![tut10-1](https://github.com/user-attachments/assets/c97ad466-1df6-4403-a7ac-23e0b0edc805)
+
 Upon completing the production run, you will observe that the system transitions into a flat bilayer, as expected. This is where introducing a “Wall,” as discussed in the second part of Tutorial 6, becomes useful.
+
 
 To proceed, use **SOL** again to solvate the equilibrated (in vacuum) 1D Fourier-shaped POPC bilayer with a wall. You will need the **eq_v.gro**, **system_2.top**, and **Wall.itp** files from the second part of Tutorial 6. After solvation, simulate the system using **GROMACS**, following the same steps as above. For the energy minimization and equilibration steps, the wall beads should be restrained.
 
