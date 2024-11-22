@@ -1,4 +1,4 @@
-## Tutorial6: Fixed Shapes
+## Tutorial 6: Fixed Shapes
 
 **PCG** enables the generation of membranes with specific shapes, including flat bilayers, spheres, cylinders, and other periodic structures, which can be defined as a sum of 1D Fourier modes. This process does not require a **.tsi** file.
 In the **.str** file, shape information is defined as follows to create different structures.
