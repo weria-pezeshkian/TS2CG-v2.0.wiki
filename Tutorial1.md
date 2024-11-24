@@ -71,4 +71,5 @@ To run the outputs from TS2CG, follow these steps:
 
 
 
+![tut1-big](https://github.com/user-attachments/assets/97e7c454-a677-4de4-935f-540e2640813c)
 
