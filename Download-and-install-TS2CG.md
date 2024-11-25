@@ -6,7 +6,7 @@ TS2CG is implemented in C++ and includes three separate scripts. *Pointillism* (
 Builder* (PCG) and *Solvate* (SOL).
 
 The minimum installation requirements are:
-- Up-to-date *C++ compilers*. (No specific need for c++11 or any of the above)
+- Up-to-date *C++ compilers*.
 - *Python* 3.6 or later.
 - *CMake* version 3.10 or later.
 
@@ -37,21 +37,27 @@ cd TS2CG1.2
 python3 -m venv venv && source venv/bin/activate # Not required, but often convenient.
 pip3 install .
 ```
-#### To install it similarly to the older versions, follow these steps
+
+## Usage
+
+```console
+TS2CG --help
 ```
-cd TS2CG1.2/MembraneBuilder
-g++ -c -O3 *.cpp
-g++ -o PCG *.o
 
-cd TS2CG1.2/Pointillism
-g++ -c -O3 *.cpp
-g++ -o PLM *.o
+### Pointillism
+...
+```console
+TS2CG PLM -h
+```
 
-cd TS2CG1.2/Solvate
-g++ -c -O3 *.cpp
-g++ -o SOL *.o
+### Membrane Builder
+...
+```console
+TS2CG PCG -h
+```
 
-cp PCG ../
-cp PLM ../
-cp SOL ../
+### Solvate
+...
+```console
+TS2CG SOL -h
 ```
