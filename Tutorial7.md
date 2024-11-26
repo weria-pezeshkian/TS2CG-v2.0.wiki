@@ -78,6 +78,8 @@ TS2CG PCG -dts point -str One_D_Fourier_DOP.str -LLIB Martini3.LIB
 
 You should now have obtained **output.top** and **output.gro**. The latter can be visualized using VMD or your preferred visualization software. The CDL0s should now be placed where the curvature is negative as visualized picture below for reference where CDL0 is represented by the magenta color. 
 
+![tut7](https://github.com/user-attachments/assets/f862dc71-89d6-489c-8f53-13951899649c)
+
 > ---
 > **NOTE:**
 > 
