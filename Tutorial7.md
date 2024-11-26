@@ -10,7 +10,7 @@ Where $C_0$ refers to the initial curvature and is defined for the individual li
 
 For example, it is known that cardiolipin favors negatively curved regions and so we can choose $C_0$ for cardiolipin so that the equation becomes negative and TS2CG will place cardiolipin in the negatively curved regions of the membrane. A higher value of k enhances the lipid placement
 
-The workflow for the lipid placement is to first create a point folder with PCG then modify the point folder using **DOP** and then build the lipid bilayer using PCG again.
+The workflow for the lipid placement is to first create a point folder with PCG then modify the point folder using **DOP** and then build the lipid bilayer using **PCG** again.
 
 **Step 1. Create a point folder using **PCG**.**
 
