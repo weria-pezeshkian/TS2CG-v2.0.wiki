@@ -2,19 +2,19 @@
 
 In this tutorial, we will create a curved lipid bilayer containing POPC and cardiolipin (CDL0) where the lipids will be placed based on their preferred curvature. Bringing the output of TS2CG closer to equilibrium. 
 
-The following equation is implemented into TS2CG DOP and by setting values for $C_0$ and $k$ we can decide where to place which lipid: 
+The following equation is implemented into **TS2CG DOP** and by setting values for $C_0$ and $k$ we can decide where to place which lipid: 
 
 $e^{-k(C_1+C_2-C_0)^2}$
 
 Where $C_0$ refers to the initial curvature and is defined for the individual lipid-type whereas $k$ is the same for all lipid-types. 
 
-For example, it is known that cardiolipin favors negatively curved regions and so we can choose $C_0$ for cardiolipin so that the equation becomes negative and TS2CG will place cardiolipin in the negatively curved regions of the membrane. A higher value of k enhances the lipid placement
+For example, it is known that cardiolipin favors negatively curved regions and so we can choose $C_0$ for cardiolipin so that the equation becomes negative and **TS2CG** will place cardiolipin in the negatively curved regions of the membrane. A higher value of k enhances the lipid placement
 
-The workflow for the lipid placement is to first create a point folder with PCG then modify the point folder using DOP and then build the lipid bilayer using PCG again.
+The workflow for the lipid placement is to first create a point folder with PCG then modify the point folder using **DOP** and then build the lipid bilayer using PCG again.
 
-**Step 1. Create a point folder using PCG.**
+**Step 1. Create a point folder using **PCG**.**
 
-Creating a **point** folder using PCG only requires a **.str** in the working directory. In PCG there is a flag **-WPointDir** which creates the **point** folder. In this tutorial we use the One_D_Fourier shape. The **.str** in this tutorial is provided and looks like this:
+Creating a **point** folder using PCG only requires a **.str** in the working directory. In **PCG** there is a flag **-WPointDir** which creates the **point** folder. In this tutorial, we use the 1D Fourier shape. The **.str** in this tutorial is provided and looks like this:
 
 ```
 [Lipids List]
