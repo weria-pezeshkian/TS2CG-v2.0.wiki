@@ -32,7 +32,7 @@ End
  End
 ```
 
-Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our One_D_Fourier shape: 
+Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our 1D_Fourier shape: 
 
 ```
 TS2CG PCG -str One_D_Fourier.str -function analytical_shape -WPointDir 
