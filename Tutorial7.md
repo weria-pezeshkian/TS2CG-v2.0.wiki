@@ -1,38 +1,39 @@
 ## Tutorial 7: Placing Lipids Based on Favored Curvature
 
-In this tutorial, we will create a curved lipid bilayer containing POPC and cardiolipin (CDL0) where the lipids will be placed based on their preferred curvature. Bringing the output of TS2CG closer to equilibrium. 
-
-The following equation is implemented into **TS2CG DOP** and by setting values for $C_0$ and $k$ we can decide where to place which lipid: 
+In this tutorial, we will create a curved lipid bilayer containing POPC and cardiolipin (CDL0), where the lipids will be placed based on their preferred curvature, bringing the output of TS2CG closer to equilibrium.
+The following equation is implemented into **TS2CG DOP**, allowing us to determine lipid placement by setting values for $C0$ and $k$: 
 
 $e^{-k(C_1+C_2-C_0)^2}$
 
-Where $C_0$ refers to the initial curvature and is defined for the individual lipid-type whereas $k$ is the same for all lipid-types. 
+Here, $C0$ represents the initial curvature, which is defined for each lipid type, while $k$ is the same for all lipid types.
+For instance, it is known that cardiolipin favors negatively curved regions. By selecting a $C0$ value for cardiolipin that makes the equation negative, TS2CG will position cardiolipin in the negatively curved areas of the membrane. A higher $k$ value further enhances the precision of lipid placement.
+The lipid placement process involves three key steps:
 
-For example, it is known that cardiolipin favors negatively curved regions and so we can choose $C_0$ for cardiolipin so that the equation becomes negative and TS2CG will place cardiolipin in the negatively curved regions of the membrane. A higher value of k enhances the lipid placement
-
-The workflow for the lipid placement is to first create a point folder with PCG then modify the point folder using **DOP** and then build the lipid bilayer using **PCG** again.
+1. Creating a point folder using **PCG**.
+2. Modifying the point folder using **DOP**.
+3. Building the lipid bilayer with **PCG** again.
 
 **Step 1. Create a point folder using **PCG**.**
 
-Creating a **point** folder using PCG only requires a **.str** in the working directory. In **PCG** there is a flag **-WPointDir** which creates the **point** folder. In this tutorial, we use the 1D Fourier shape. The **.str** in this tutorial is provided and looks like this:
+Creating a point folder with **PCG** requires a **.str** file in the working directory. The **-WPointDir** flag in **PCG** generates the point folder. In this tutorial, we utilize a 1D Fourier shape. The provided **.str** file for this tutorial looks as follows:
 
 ```
 [Lipids List]
 ;lipidnname ratio_up ratio_down  APL
-POPC 1  1  0.64 ;Not necessary in this step but shouldn´t be removed.
+POPC   1    1    0.64   ;Not necessary in this step but shouldn´t be removed.
 End
- [Shape Data]
- ShapeType 1D_PBC_Fourier
- Box    30    10    20
- WallRange    0     1    0    1
- Density      3     1
- Thickness    4
- Mode        1.5    1    0
- Mode        2.5    2    0
- End
-```
 
-Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our 1D_Fourier shape: 
+[Shape Data]
+ShapeType 1D_PBC_Fourier
+Box    30    10    20
+WallRange    0     1    0    1
+Density      3     1
+Thickness    4
+Mode        1.5    1    0
+Mode        2.5    2    0
+End
+```
+Start by using the command below to obtain a point folder containing two files called InnerBM.dat and OuterBM.dat for our 1D_Fourier shape:
 
 ```
 TS2CG PCG -str input.str -function analytical_shape -WPointDir 
@@ -40,37 +41,36 @@ TS2CG PCG -str input.str -function analytical_shape -WPointDir
 
 **Step 2. Modify point folder using DOP**
 
-In this step, we aim to modify the point folder from the previous step in a way that **PCG** (in the next step) knows where to place which lipids. 
-
-Modifying the point folder requires a **domain_input.txt** which is provided but you can always use
+In this step, we aim to modify the point folder from the previous step so that PCG (in the next step) knows where to place each lipid. Modifying the point folder requires a domain_input.txt file, which is provided. However, you can also use the following command to check the expected format and try creating your own:
 
 ```
 TS2CG DOP -h
 ```
-
-to see what it should look like and try your own. The **domain_input.txt** specifies which lipids to use, how much of each lipid, C0 for the different lipids, and area per lipid. In this tutorial 7:3 of POPC and CDL0 is used, C0 is 0 for POPC and -0.5 for CDL0: 
+The domain_input.txt specifies which lipids to use, their respective proportions, C0 values for each lipid, and the area per lipid. In this tutorial, a 7:3 ratio of POPC to CDL0 is used, with C0 = 0 for POPC and C0 = -0.5 for CDL0.
 
 ```
 ; domain lipid percentage c0 density
-0 POPC .7 0.0 0.64
-1 CDL0 .3 -0.5 1.2
+0    POPC    .7    0.0    0.64
+1    CDL0    .3   -0.5    1.2
 ```
 
-Now you only have one more variable to define, namely **k**, which is defined by a flag in the TS2CG DOP command. In this tutorial we suggest that you choose 10 as the first **k** value but we strongly recommend trying other values of **k** as well to learn the impact of the variable. 
+Now, you only need to define one more variable: k, which is specified using a flag in the **TS2CG DOP** command. In this tutorial, we suggest setting the initial $k$ value to 10, but we strongly recommend experimenting with other values of $k$ to better understand its impact on lipid placement.
 
-Use the following command to modify the point folder: 
+To modify the point folder, use the following command:
+
 
 ```
-TS2CG DOP -i domain_input.txt -ni One_D_Fourier_DOP.str -k 10
+TS2CG DOP -i domain_input.txt -ni input_DOP.str -k 10
 ```
 
-This should provide you with a new and updated **point** folder and a new **.str** called **One_D_Fourier_DOP.str** containing information about the different domains based on the **domain_input.txt**. 
+This command will generate a new, updated point folder and a new **.str** file called **input_DOP.str**, which contains information about the different domains based on the **domain_input.txt** file.
 
-**Step 3. Build a bilayer based on modified point folder using PCG.**
 
-Finally, in this step you will use PCG as done in previous tutorials but with the files provided by DOP in the previous step. Namely, the modified **point** and **One_D_Fourier_DOP.str**. 
+**Step 3. Build a bilayer based on the modified point folder using PCG.**
 
-Execute PCG using the command below to build the membrane: 
+In this final step, you will use **PCG** as done in previous tutorials, but with the files provided by DOP in the previous step—specifically, the modified point folder and the input_DOP.str file.
+Execute the following PCG command to build the membrane:
+
 
 ```
 TS2CG PCG -dts point -str One_D_Fourier_DOP.str -LLIB Martini3.LIB
