@@ -35,12 +35,12 @@ End
 Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our 1D_Fourier shape: 
 
 ```
-TS2CG PCG -str One_D_Fourier.str -function analytical_shape -WPointDir 
+TS2CG PCG -str input.str -function analytical_shape -WPointDir 
 ```
 
-**Step 2. Modify point folder using DOP.**
+**Step 2. Modify point folder using DOP**
 
-In this step we aim to modify the point folder from the previous step in a way that PCG (in the next step) knows where to place which lipids. 
+In this step, we aim to modify the point folder from the previous step in a way that **PCG** (in the next step) knows where to place which lipids. 
 
 Modifying the point folder requires a **domain_input.txt** which is provided but you can always use
 
