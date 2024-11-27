@@ -66,35 +66,39 @@ TS2CG DOP -i domain_input.txt -ni input_DOP.str -k 10
 This command will generate a new, updated point folder and a new **.str** file called **input_DOP.str**, which contains information about the different domains based on the **domain_input.txt** file.
 
 
-**Step 3. Build a bilayer based on the modified point folder using PCG.**
+**Step 3. Build a bilayer based on the modified point folder using PCG**
 
-In this final step, you will use **PCG** as done in previous tutorials, but with the files provided by DOP in the previous step—specifically, the modified point folder and the input_DOP.str file.
-Execute the following PCG command to build the membrane:
+In this final step, you will use **PCG** as done in previous tutorials, but with the files provided by **DOP** in the last step, the modified point folder, and the **input_DOP.str** file.
 
+Execute the following **PCG** command to build the membrane:
 
 ```
-TS2CG PCG -dts point -str One_D_Fourier_DOP.str -LLIB Martini3.LIB
+TS2CG PCG -dts point -str input_DOP.str -LLIB ./files/Martini3.LIB
 ```
 
-You should now have obtained **output.top** and **output.gro**. The latter can be visualized using VMD or your preferred visualization software. The CDL0s should now be placed where the curvature is negative as visualized picture below for reference where CDL0 is represented by the magenta color. 
+This will generate **system.top** and **system.gro** files. The **system.top** file can be visualized using VMD or any other preferred visualization software. The cardiolipin (CDL0) lipids should now be positioned in the negatively curved regions of the membrane, as shown in the image below, where CDL0 is represented in magenta.
 
 ![tut7](https://github.com/user-attachments/assets/f862dc71-89d6-489c-8f53-13951899649c)
 
 > ---
 > **NOTE:**
 > 
-> Finding a good $C_0$ value is a matter of trial and error or more rigorous studies into the distribution of lipids in a membrane. When you move on to your own systems test various $C_0$ and in combination with different values of $k$ until you obtain the aspired outcome. Furthermore, if you wish to compare different outcomes remember to change the name of the new **.str**, **output.gro** and **output.top** since TS2CG DOP will overwrite them otherwise. 
+> Finding a good $C_0$ value is a matter of trial and error or more rigorous studies into the distribution of lipids in a membrane. When you move on to your own systems, test various $C_0$ and in combination with different values of $k$ until you obtain the desired outcome. Furthermore, if you wish to compare different outcomes, remember to change the name of the new **.str**, **system.gro** and **system.top** since **TS2CG DOP** will overwrite them otherwise. 
 >
 > ---
 
 > ---
 > **NOTE:**
 > 
-> A negative C0 will make Equation 1 negative for CDL0 instructing PCG to place CDL0 in the negatively curved regions, which is enhanced by a k-value of 10. Whereas a positive C0 will do the opposite for POPC, in this case. 
+> A negative $C0$ will make Equation 1 negative for CDL0, instructing **PCG** to place CDL0 in the negatively curved regions, which is enhanced by a $k$-value of 10. Conversely, a positive $C0$ will have the opposite effect for POPC in this case. 
 >
 > ---
 
-A script named **run_tut7.sh** is available in the tut7 folder. This script will generate a mixed membrane of POPC and CDL0. The membrane will be curved and CDL0 will be placed in the negatively curved regions. The script will run the TS2CG output using GROMACS. 
+A script named **run_tut7.sh** is available in the **tut7** folder. This script will generate a mixed membrane of POPC and CDL0. The membrane will be curved, and CDL0 will be placed in the negatively curved regions. The script will run the TS2CG output using GROMACS with the following steps. 
 
-1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, exluding solvent from the system. 
-2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.  
+1. **Energy Minimization with Softcore Potential**: Perform a short, 50-step energy minimization using the softcore potential, applying restraints to the lipid headgroups and protein backbones. Note that this step is optional and may not be necessary for all systems.
+
+2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
+
+3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
+
