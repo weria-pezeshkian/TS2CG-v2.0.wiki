@@ -6,7 +6,7 @@ The following equation is implemented into **TS2CG DOP**, allowing us to determi
 $e^{-k(C_1+C_2-C_0)^2}$
 
 Here, $C_0$ represents the initial curvature, which is defined for each lipid type, while $k$ is the same for all lipid types.
-For instance, it is known that cardiolipin favors negatively curved regions. By selecting a $C0$ value for cardiolipin that makes the equation negative, TS2CG will position cardiolipin in the negatively curved areas of the membrane. A higher $k$ value further enhances the precision of lipid placement.
+For instance, it is known that cardiolipin favors negatively curved regions. By selecting a $C_0$ value for cardiolipin that makes the equation negative, TS2CG will position cardiolipin in the negatively curved areas of the membrane. A higher $k$ value further enhances the precision of lipid placement.
 The lipid placement process involves three key steps:
 
 1. Creating a point folder using **PCG**.
@@ -33,7 +33,7 @@ Mode        1.5    1    0
 Mode        2.5    2    0
 End
 ```
-Start by using the command below to obtain a point folder containing two files called InnerBM.dat and OuterBM.dat for our 1D_Fourier shape:
+Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our 1D_Fourier shape:
 
 ```
 TS2CG PCG -str input.str -function analytical_shape -WPointDir 
@@ -46,7 +46,7 @@ In this step, we aim to modify the point folder from the previous step so that P
 ```
 TS2CG DOP -h
 ```
-The domain_input.txt specifies which lipids to use, their respective proportions, C0 values for each lipid, and the area per lipid. In this tutorial, a 7:3 ratio of POPC to CDL0 is used, with C0 = 0 for POPC and C0 = -0.5 for CDL0.
+The domain_input.txt specifies which lipids to use, their respective proportions, C0 values for each lipid, and the area per lipid. In this tutorial, a 7:3 ratio of POPC to CDL0 is used, with $C_0$ = 0 for POPC and $C_0$ = -0.5 for CDL0.
 
 ```
 ; domain lipid percentage c0 density
@@ -54,7 +54,7 @@ The domain_input.txt specifies which lipids to use, their respective proportions
 1    CDL0    .3   -0.5    1.2
 ```
 
-Now, you only need to define one more variable: k, which is specified using a flag in the **TS2CG DOP** command. In this tutorial, we suggest setting the initial $k$ value to 10, but we strongly recommend experimenting with other values of $k$ to better understand its impact on lipid placement.
+Now, you only need to define one more variable: $k$, which is specified using a flag in the **TS2CG DOP** command. In this tutorial, we suggest setting the initial $k$ value to 10, but we strongly recommend experimenting with other values of $k$ to better understand its impact on lipid placement.
 
 To modify the point folder, use the following command:
 
@@ -90,7 +90,7 @@ This will generate **system.top** and **system.gro** files. The **system.top** f
 > ---
 > **NOTE:**
 > 
-> A negative $C0$ will make Equation 1 negative for CDL0, instructing **PCG** to place CDL0 in the negatively curved regions, which is enhanced by a $k$-value of 10. Conversely, a positive $C0$ will have the opposite effect for POPC in this case. 
+> A negative $C_0$ will make Equation 1 negative for CDL0, instructing **PCG** to place CDL0 in the negatively curved regions, which is enhanced by a $k$-value of 10. Conversely, a positive $C0$ will have the opposite effect for POPC in this case. 
 >
 > ---
 
