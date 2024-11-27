@@ -5,10 +5,12 @@ We will read in a membrane, explore the different methods to access different pa
 
 ```python
 # We do some imports to help us with our different steps below:
+
 import numpy as np
 import matplotlib.pyplot as plt
 
 # And we load TS2CG to get access to the framework
+
 import TS2CG
 ```
 
@@ -24,12 +26,11 @@ We are given a warning here. Luckily, this is nothing to worry about, as it just
 
 ```python
 # First, let's look at the inclusions we got.
+
 point.inclusions.get_all()
-# We see a dictionary of all the inclusions, their id, their type and their location on the point grid as the point id.
+
+# We see a dictionary of all the inclusions, their id, their type, and their location on the point grid as the point id.
 ```
-
-
-
 
     [{'id': 0,
       'type_id': 1,
@@ -44,19 +45,16 @@ point.inclusions.get_all()
       'point_id': 30,
       'orientation': array([-0.177, -0.945,  0.275])}]
 
-
-
-
 ```python
 # Now we add another protein of type 2.
+
 point.inclusions.add_protein(type_id=2,point_id=17)
+
 # We can also set the orientation, but now it will default to [1,0,0].
 # Let's look at our inclusions list, but restrain ourselves to proteins of type 2.
+
 point.inclusions.get_by_type(2)
 ```
-
-
-
 
     [{'id': 2,
       'type_id': 2,
@@ -65,12 +63,13 @@ point.inclusions.get_by_type(2)
      {'id': 3, 'type_id': 2, 'point_id': 17, 'orientation': array([1., 0., 0.])}]
 
 
-
-
 ```python
-#Now we overwrite the point folder with our altered version.
+# Now we overwrite the point folder with our altered version.
+
 point.save()
+
 #Let's run PCG and look at the new inclusion.
+
 !TS2CG PCG -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout system -dts point_tut4_start
 ```
 As we can see, we have added another protein of type 2 to our vesicle.
@@ -79,32 +78,29 @@ As we can see, we have added another protein of type 2 to our vesicle.
 
 But, similarly to tutorial 4, lipids are in the transport protein, which was fixed via exclusions in the earlier tutorial. Let's add exclusions here as well.
 
-
 ```python
-#Let's look at the existing exclusions.
+# Let's look at the existing exclusions.
+
 point.exclusions.get_all()
-#No exclusions found. Let's loop through our proteins of type 2 and add exclusions in the exact same location. We need the point ID as a list:
+
+# No exclusions found. Let's loop through our proteins of type 2 and add exclusions in the exact same location. We need the point ID as a list:
+
 exclusion_locations=[d["point_id"] for d in point.inclusions.get_by_type(2)]
 for id in exclusion_locations:
     point.exclusions.add_pore(point_id=id,radius=1.0)
 
 #See, if it populated the exclusions, and save the folder a long the way for visualization
+
 point.exclusions.get_all()
 point.save()
 ```
-
 
 ```python
 point.exclusions.get_all()
 ```
 
-
-
-
     [{'id': 0, 'point_id': 30, 'radius': 1.0},
      {'id': 1, 'point_id': 17, 'radius': 1.0}]
-
-
 
 
 ```python
@@ -122,6 +118,7 @@ We will want to add some POPE lipids in a weighted randomized fashion. While thi
 
 ```python
 # We start by looping over the point and finding the north pole. The north pole will be where the z value is maximum.
+
 id_with_maximum_z=np.argmax(point.outer.coordinates[:,2])
 id_with_minimum_z=np.argmin(point.outer.coordinates[:,2])
 maximum_distance=np.linalg.norm(point.outer.coordinates[id_with_maximum_z]-point.outer.coordinates[id_with_minimum_z])
