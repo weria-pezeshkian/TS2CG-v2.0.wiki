@@ -1,6 +1,6 @@
-This is the notebook for Tutorial 9 of TS2CG, each python and PCG cell can be directly moved to a jupyter notebook to test the steps. In this tutorial, we will use the base features of the point class in python, which modifies the point folder created by PLM. After each modification, we can update the point folder and run PCG to obstain a structure.
+This is the notebook for Tutorial 9 of TS2CG, each python and **PCG** cell can be directly moved to a Jupiter notebook to test the steps. In this tutorial, we will use the base features of the point class in Python, which modifies the point folder created by **PLM**. After each modification, we can update the **point** folder and run **PCG** to obstain a structure.
 
-We will read in a membrane, explore the different methods to access different parts of the folder, and modify some inclusions, exclusions and domains.
+We will read in a membrane, explore the different methods to access different parts of the folder, and modify some inclusions, exclusions, and domains.
 
 
 ```python
@@ -12,14 +12,14 @@ import matplotlib.pyplot as plt
 import TS2CG
 ```
 
-For this first part of the tutorial, we will start with the point folder created in Tutorial 4. The folder contains a round bilayer vesicle and three protein inclusions of two different types.
+For this first part of the tutorial, we will start with the **point** folder created in Tutorial 4. The folder contains a round bilayer vesicle and three protein inclusions of two different types.
 
 
 ```python
 point=TS2CG.core.point.Point("./point_tut4_start")
 ```
 
-We are given a warning here. Luckily, this is nothing to worry about, as it just informs us that one of our input files is empty. Something we can easily check and confirm, if we want it that way. In our case point_tutorial4/ExcData.dat does not contain any exclusions, which is acceptable. It does, however, contain Inclusions. In this next step, we will add some more.
+We are given a warning here. Luckily, this is nothing to worry about, as it just informs us that one of our input files is empty. Something we can easily check and confirm if we want it that way. In our case, **point_tutorial4/ExcData.dat** does not contain any exclusions, which is acceptable. It does, however, contain Inclusions. In this next step, we will add some more.
 
 
 ```python
