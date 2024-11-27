@@ -11,7 +11,7 @@ The lipid placement process involves three key steps:
 
 1. Creating a point folder using **PCG**.
 2. Modifying the point folder using **DOP**.
-3. Building the lipid bilayer with **PCG** again.
+3. Building the lipid bilayer with **PCG**.
 
 **Step 1. Create a point folder using **PCG**.**
 
