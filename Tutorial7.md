@@ -39,7 +39,7 @@ Start by using the command below to obtain a **point** folder containing two f
 TS2CG PCG -str input.str -function analytical_shape -WPointDir 
 ```
 
-**Step 2. Modify point folder using DOP**
+**Step 2. Modify the point folder using DOP**
 
 In this step, we aim to modify the point folder from the previous step so that PCG (in the next step) knows where to place each lipid. Modifying the point folder requires a domain_input.txt file, which is provided. However, you can also use the following command to check the expected format and try creating your own:
 
