@@ -4,11 +4,11 @@ We will read in a membrane, explore the different methods to access different pa
 
 
 ```python
-#We do some imports to help us with our different steps below:
+# We do some imports to help us with our different steps below:
 import numpy as np
 import matplotlib.pyplot as plt
 
-#And we load TS2CG to get access to the framework
+# And we load TS2CG to get access to the framework
 import TS2CG
 ```
 
@@ -23,7 +23,7 @@ We are given a warning here. Luckily, this is nothing to worry about, as it just
 
 
 ```python
-#First, let's look at the inclusions we got.
+# First, let's look at the inclusions we got.
 point.inclusions.get_all()
 # We see a dictionary of all the inclusions, their id, their type and their location on the point grid as the point id.
 ```
@@ -48,7 +48,7 @@ point.inclusions.get_all()
 
 
 ```python
-#Now we add another protein of type 2.
+# Now we add another protein of type 2.
 point.inclusions.add_protein(type_id=2,point_id=17)
 # We can also set the orientation, but now it will default to [1,0,0].
 # Let's look at our inclusions list, but restrain ourselves to proteins of type 2.
@@ -73,70 +73,6 @@ point.save()
 #Let's run PCG and look at the new inclusion.
 !TS2CG PCG -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout system -dts point_tut4_start
 ```
-
-    
-    ███████████████████████████████████████████████████████████████  
-                          CG Membrane builder              
-                             Version:  1.2  
-    ███████████████████████████████████████████████████████████████  
-    ---> attempting to obtain point data 
-    --> inclusion file is provided, we will generate proteins according to this file 
-    ---> point data has been obtained 
-    ---> attempting to generate molecule type 
-    ---> generating molecule types from  input.str  file
-    --> Note: the lipids will be generated from < Martini Map CG> Lipid Library, of version:  Martini 3
-    --> This library contains 125 lipid types 
-    ---> molecule types have been generated 
-    ---> reading protein information from the str file 
-    
-              |------------------------------------------------------------|
-              |     Protein List and ID have been read from the input file |
-              |------------------------------------------------------------| 
-              |        inclusion with id 1 is mapped to ------> protein1
-              |        inclusion with id 2 is mapped to ------> protein2
-              |------------------------------------------------------------| 
-    
-    ---> protein information in the str file, lib/gro files and inclusion info matches well 
-    ---> proteins are placed, now we remove points that are close to the proteins 
-    ---> generating domains using the input files 
-    ---> warning: there is a domain defined with domain id of 1 while no point with this domain exist 
-    ---> note: this could has happened because some points are covered my protein or exclusions! 
-    ---> warning: there is a domain defined with domain id of 1 while no point with this domain exist 
-    ---> note: this could has happened because some points are covered my protein or exclusions! 
-    ---> checking if the domain ids in str file covers all in the point files 
-    ---> domain ids are all good 
-    ---> now,  the domain info will be used to place lipids 
-    expected time:  ████
-    remaining time: ████
-            |--------------------------------------------------| 
-            |        Information on the Generated Lipids       |
-            |--------------------------------------------------| 
-            | -> For domain with ID 0 
-            |   -> PCG created 6131  molecules of POPC 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 0 
-            |   -> PCG created 3758  molecules of POPC 
-            |     In the lower monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 0  molecules of POPE 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 0  molecules of POPE 
-            |     In the lower monolayer 
-            |     
-            |-------------------------------------------------- 
-    ---> attempting to make the wall beads 
-    ---> attempting to write the final gro file 
-    ---> attempting to write the final topology file 
-     ██████████████████████████████████████████████████████████████  
-     █████████  Seems everything went well. Well done! ████████████  
-     ██████████████████████████████████████████████████████████████  
-    
-
-
 As we can see, we have added another protein of type 2 to our vesicle.
 
 ![1](https://github.com/user-attachments/assets/3a872ad6-6498-43f2-af2e-637947a01740)
@@ -175,72 +111,6 @@ point.exclusions.get_all()
 !TS2CG PCG -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout system -dts point_tut4_start
 ```
 
-    
-    ███████████████████████████████████████████████████████████████  
-                          CG Membrane builder              
-                             Version:  1.2  
-    ███████████████████████████████████████████████████████████████  
-    ---> attempting to obtain point data 
-    --> inclusion file is provided, we will generate proteins according to this file 
-    --> exclusion file is provided, meaning the system contains pores 
-     Note: we are excluding points based on exclusion, If it is slow, contact the developer 
-    ---> point data has been obtained 
-    ---> attempting to generate molecule type 
-    ---> generating molecule types from  input.str  file
-    --> Note: the lipids will be generated from < Martini Map CG> Lipid Library, of version:  Martini 3
-    --> This library contains 125 lipid types 
-    ---> molecule types have been generated 
-     Note: we are excluding points based on exclusion, If it is slow, contact the developer 
-    ---> reading protein information from the str file 
-    
-              |------------------------------------------------------------|
-              |     Protein List and ID have been read from the input file |
-              |------------------------------------------------------------| 
-              |        inclusion with id 1 is mapped to ------> protein1
-              |        inclusion with id 2 is mapped to ------> protein2
-              |------------------------------------------------------------| 
-    
-    ---> protein information in the str file, lib/gro files and inclusion info matches well 
-    ---> proteins are placed, now we remove points that are close to the proteins 
-    ---> generating domains using the input files 
-    ---> warning: there is a domain defined with domain id of 1 while no point with this domain exist 
-    ---> note: this could has happened because some points are covered my protein or exclusions! 
-    ---> warning: there is a domain defined with domain id of 1 while no point with this domain exist 
-    ---> note: this could has happened because some points are covered my protein or exclusions! 
-    ---> checking if the domain ids in str file covers all in the point files 
-    ---> domain ids are all good 
-    ---> now,  the domain info will be used to place lipids 
-    expected time:  ████
-    remaining time: ████
-            |--------------------------------------------------| 
-            |        Information on the Generated Lipids       |
-            |--------------------------------------------------| 
-            | -> For domain with ID 0 
-            |   -> PCG created 6124  molecules of POPC 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 0 
-            |   -> PCG created 3756  molecules of POPC 
-            |     In the lower monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 0  molecules of POPE 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 0  molecules of POPE 
-            |     In the lower monolayer 
-            |     
-            |-------------------------------------------------- 
-    ---> attempting to make the wall beads 
-    ---> attempting to write the final gro file 
-    ---> attempting to write the final topology file 
-     ██████████████████████████████████████████████████████████████  
-     █████████  Seems everything went well. Well done! ████████████  
-     ██████████████████████████████████████████████████████████████  
-    
-
-
 We have successfully removed the lipids from inside the protein by overlaying the exclusions.
 
 ![2](https://github.com/user-attachments/assets/46670139-a93f-4578-a4ec-29a835469d27)
@@ -272,70 +142,8 @@ In order to receive a output from PCG, we need to update the input.str and tell 
 !TS2CG PCG -str input_POPE.str -Bondlength 0.2 -LLIB Martini3.LIB -defout system -dts point_tut4_start
 ```
 
-    
-    ███████████████████████████████████████████████████████████████  
-                          CG Membrane builder              
-                             Version:  1.2  
-    ███████████████████████████████████████████████████████████████  
-    ---> attempting to obtain point data 
-    --> inclusion file is provided, we will generate proteins according to this file 
-    --> exclusion file is provided, meaning the system contains pores 
-     Note: we are excluding points based on exclusion, If it is slow, contact the developer 
-    ---> point data has been obtained 
-    ---> attempting to generate molecule type 
-    ---> generating molecule types from  input_POPE.str  file
-    --> Note: the lipids will be generated from < Martini Map CG> Lipid Library, of version:  Martini 3
-    --> This library contains 125 lipid types 
-    ---> molecule types have been generated 
-     Note: we are excluding points based on exclusion, If it is slow, contact the developer 
-    ---> reading protein information from the str file 
-    
-              |------------------------------------------------------------|
-              |     Protein List and ID have been read from the input file |
-              |------------------------------------------------------------| 
-              |        inclusion with id 1 is mapped to ------> protein1
-              |        inclusion with id 2 is mapped to ------> protein2
-              |------------------------------------------------------------| 
-    
-    ---> protein information in the str file, lib/gro files and inclusion info matches well 
-    ---> proteins are placed, now we remove points that are close to the proteins 
-    ---> generating domains using the input files 
-    ---> checking if the domain ids in str file covers all in the point files 
-    ---> domain ids are all good 
-    ---> now,  the domain info will be used to place lipids 
-    expected time:  ████
-    remaining time: ████
-            |--------------------------------------------------| 
-            |        Information on the Generated Lipids       |
-            |--------------------------------------------------| 
-            | -> For domain with ID 0 
-            |   -> PCG created 5093  molecules of POPC 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 0 
-            |   -> PCG created 3756  molecules of POPC 
-            |     In the lower monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 1030  molecules of POPE 
-            |     In the upper monolayer 
-            |     
-            | -> For domain with ID 1 
-            |   -> PCG created 0  molecules of POPE 
-            |     In the lower monolayer 
-            |     
-            |-------------------------------------------------- 
-    ---> attempting to make the wall beads 
-    ---> attempting to write the final gro file 
-    ---> attempting to write the final topology file 
-     ██████████████████████████████████████████████████████████████  
-     █████████  Seems everything went well. Well done! ████████████  
-     ██████████████████████████████████████████████████████████████  
-    
-
-
-This places POPE lipds accordingly.
+This places POPE lipids accordingly.
 
 ![3](https://github.com/user-attachments/assets/cc4d0fb4-5f37-4f50-b76e-db2f3f347208)
 
-With this, we have used the point folder manipulater class in TS2CG to change the inclusions, the exclusions, and the domain composition on the fly and tailored to our needs.
+With this, we have used the point folder manipulator class in TS2CG to change the inclusions, the exclusions, and the domain composition on the fly and tailored to our needs.
