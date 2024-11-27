@@ -5,7 +5,7 @@ The following equation is implemented into **TS2CG DOP**, allowing us to determi
 
 $e^{-k(C_1+C_2-C_0)^2}$
 
-Here, $C0$ represents the initial curvature, which is defined for each lipid type, while $k$ is the same for all lipid types.
+Here, $C_0$ represents the initial curvature, which is defined for each lipid type, while $k$ is the same for all lipid types.
 For instance, it is known that cardiolipin favors negatively curved regions. By selecting a $C0$ value for cardiolipin that makes the equation negative, TS2CG will position cardiolipin in the negatively curved areas of the membrane. A higher $k$ value further enhances the precision of lipid placement.
 The lipid placement process involves three key steps:
 
