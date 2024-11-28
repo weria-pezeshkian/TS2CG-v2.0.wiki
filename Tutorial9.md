@@ -7,7 +7,6 @@ We will read in a membrane, explore the different methods to access different pa
 # We do some imports to help us with our different steps below:
 
 import numpy as np
-import matplotlib.pyplot as plt
 
 # And we load TS2CG to get access to the framework
 
