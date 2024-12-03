@@ -1,10 +1,10 @@
 # Command line options 
 
-## PLM
+## Pointillism (PLM)
 
-## PCG
+## MembraneBuilder (PCG)
 
-## SOL
+## Solvate (SOL)
 
 ## Point Class
 
