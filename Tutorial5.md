@@ -1,5 +1,7 @@
 ## Tutorial 5: Protein with a Specific Domain
 
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut5).
+
 In this tutorial, we will add two types of proteins to a vesicle and define a specific lipid domain for each protein copy. The proteins are named **P1.gro** and **P2.gro**, which will be referred to as **protein1** and **protein2** for the remainder of this tutorial.
 
 To do this, we need to modify the **.tsi** file either manually or with the routines supplied in the **PointUpdaterClass (PUC)**. First, we will attempt the manual method, and then use the **DAI** program in **PUC** to automatize it.
