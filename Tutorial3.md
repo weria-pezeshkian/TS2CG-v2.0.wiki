@@ -1,5 +1,7 @@
 ## Tutorial 3: Membrane Domains
 
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut3).
+
 To create a membrane containing two or more distinct lipid domains, we need to modify the **.tsi** file. These changes can be made either manually or with the routines supplied in the **PointUpdaterClass (PUC)**. First, we will attempt the manual method, and then use the **DAI** program in **PUC** to automatize it.
 
 ### 3-1. Manual Method:
