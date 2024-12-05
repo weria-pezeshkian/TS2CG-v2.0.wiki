@@ -2,10 +2,6 @@
 
 Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bring you simple cases to showcase the different features incorporated in the program. A full local version of all tutorials can be downloaded [here](link).
 
-- **Tutorial 1: Creating a Simple Vesicle** 
-
-
-
 
 <table>
   <tr>
@@ -14,47 +10,6 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   </tr>
 </table>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tutorial 1 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a single lipid type.
 
  The instruction chapter can be found [here](Tutorial1).
 
