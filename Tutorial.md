@@ -2,17 +2,24 @@
 
 Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bring you simple cases to showcase the different features incorporated in the program. A full local version of all tutorials can be downloaded [here](link).
 
-- **Tutorial 1: Creating a Simple Vesicle** <div style="display: flex;">
-  <div style="margin-right: 20px;">
-    <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="100">
-  </div>
-  <div>
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  </div>
-</div>
+- **Tutorial 1: Creating a Simple Vesicle** 
+
+### Tutorial 1: Creating a Simple Vesicle
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="100">
+    </td>
+    <td>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </td>
+  </tr>
+</table>
+
 
 
 
