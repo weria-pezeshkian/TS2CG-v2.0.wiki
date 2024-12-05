@@ -25,7 +25,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial5" style="text-decoration: none; color: inherit;"><strong>Tutorial 5: Protein with a Specific Domain</strong></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial6"><img src="https://github.com/user-attachments/assets/d4e25a72-698d-4572-a718-536cfbe6eeb4" alt="Tutorial 6 Image" width="200" height="100"></a></td>
+    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial6"><img src="https://github.com/user-attachments/assets/d4e25a72-698d-4572-a718-536cfbe6eeb4" alt="Tutorial 6 Image" width="250" height="100"></a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial6" style="text-decoration: none; color: inherit;"><strong>Tutorial 6: Fixed Shapes</strong></a></td>
   </tr>
   <tr>
