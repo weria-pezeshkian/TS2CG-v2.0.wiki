@@ -22,12 +22,19 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 
 
-<table style="border-spacing: 0;">
+<table style="border: none; width: 100%; padding: 0; margin: 0;">
   <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2"><img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial Image" width="50" height="50" style="border: none;"></a></td>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2" style="text-decoration: none; color: inherit;"><strong>Tutorial 2: Creating Lipid Mixture</strong></a></td>
+    <td style="border: none; padding: 0; margin: 0;"><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2"><img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial Image" width="50" height="50" style="border: none; padding: 0; margin: 0;"></a></td>
+    <td style="border: none; padding-left: 10px; margin: 0;"><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2" style="text-decoration: none; color: inherit;"><strong>Tutorial 2: Creating Lipid Mixture</strong></a></td>
   </tr>
 </table>
+
+
+
+
+
+
+
 
 
 
