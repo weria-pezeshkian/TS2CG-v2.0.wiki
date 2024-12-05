@@ -2,13 +2,14 @@
 
 Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bring you simple cases to showcase the different features incorporated in the program. A full local version of all tutorials can be downloaded [here](link).
 
+<html>
 <table>
   <tr>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1"><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="200" height="100" </a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1" style="text-decoration: none; color: inherit;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></a></td>
   </tr>
 </table>
-
+</html>
 
 <table cellspacing="0" cellpadding="0">
   <tr>
