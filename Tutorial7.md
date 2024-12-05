@@ -1,5 +1,7 @@
 ## Tutorial 7: Placing Lipids Based on Favored Curvature
 
+The files needed for the tutorial can be manually downloaded [here](link).
+
 In this tutorial, we will create a curved lipid bilayer containing POPC and cardiolipin (CDL0), where the lipids will be placed based on their preferred curvature, bringing the output of TS2CG closer to equilibrium.
 The following equation is implemented into **TS2CG DOP**, allowing us to determine lipid placement by setting values for $C0$ and $k$: 
 
