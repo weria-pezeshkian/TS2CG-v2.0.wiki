@@ -6,9 +6,12 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 Tutorial 1 showcases the functionality of PLM and PCG to create a simple membrane vesicle with a single lipid type.
 
+
+
+
 <div style="display: flex;">
   <div style="margin-right: 20px;">
-    <img src="[example.png](https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b)" alt="Example Image" width="300">
+    <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="300">
   </div>
   <div>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -17,6 +20,8 @@ Tutorial 1 showcases the functionality of PLM and PCG to create a simple membran
     Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
   </div>
 </div>
+
+
 
 
 
