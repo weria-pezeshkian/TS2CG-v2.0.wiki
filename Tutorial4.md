@@ -1,5 +1,7 @@
 ## Tutorial 4: Adding Protein to the Membrane
 
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut4).
+
 In this tutorial, we will add two types of proteins to a vesicle containing POPC lipids. The proteins are named **P1.gro** and **P2.gro**, which will be referred to as **protein1** and **protein2** for the remainder of this tutorial.
 
 First, we need to select vertices for protein placement in the **.tsi** file. Afterward, we will match their corresponding names in the **.gro** file with those in the **.str** file. To achieve this, we will perform some modifications on the **.tsi** and **.str** files. 
