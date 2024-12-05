@@ -1,5 +1,7 @@
 ## Tutorial 2: Creating Lipid Mixture
 
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG1.2/tree/master/Tutorials/tut2). 
+
 To create a vesicle with a 50/50 mixture of POPC and DOPC in both monolayers, execute **PLM** using **Sphere.tsi** and **PCG** with the provided **.str** file as follows:
 
 ```
