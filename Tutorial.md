@@ -8,10 +8,11 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 
 
-### Tutorial 1: Creating a Simple Vesicle
-
-<div style="text-align: center; margin: 20px 0;">
+<div style="display: inline-block; vertical-align: middle;">
   <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" style="border: 2px solid gray; padding: 5px; width: 100px;">
+</div>
+<div style="display: inline-block; vertical-align: middle;">
+  ### Tutorial 1: Creating a Simple Vesicle
 </div>
 
 
