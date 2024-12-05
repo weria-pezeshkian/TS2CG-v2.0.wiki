@@ -5,44 +5,6 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 <table>
   <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1"><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="200" height="100" </a></td>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1" style="text-decoration: none; color: inherit;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></a></td>
-
-  </tr>
-</table>
-
-
-<table>
-  <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2"><img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial 2 Image" width="200" height="100"></a></td>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2" style="text-decoration: none; color: inherit;"><strong>Tutorial 2: Creating Lipid Mixture</strong></a></td>
-  </tr>
-</table>
-
-
-
-
-
-
-
-<table>
-  <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1"><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial 1 Image" width="200" height="100"></a></td>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1" style="text-decoration: none; color: inherit;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2"><img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial 2 Image" width="200" height="100"></a></td>
-    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial2" style="text-decoration: none; color: inherit;"><strong>Tutorial 2: Creating Lipid Mixture</strong></a></td>
-  </tr>
-</table>
-
-
-
-
-
-
-<table>
-  <tr>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1"><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial 1 Image" width="200" height="100"></a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial1" style="text-decoration: none; color: inherit;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></a></td>
   </tr>
@@ -57,6 +19,10 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial4"><img src="https://github.com/user-attachments/assets/227d143b-00bd-4e71-a009-e7422e116a6b" alt="Tutorial 4 Image" width="200" height="100"></a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial4" style="text-decoration: none; color: inherit;"><strong>Tutorial 4: Adding Protein to the Membrane</strong></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial5"><img src="![tut5-1](https://github.com/user-attachments/assets/6d2f4e3a-0520-4598-a5e9-12c417eebfde)" alt="Tutorial 4 Image" width="200" height="100"></a></td>
+    <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial5" style="text-decoration: none; color: inherit;"><strong>Tutorial 4: Adding Protein to the Membrane</strong></a></td>
   </tr>
 </table>
 
