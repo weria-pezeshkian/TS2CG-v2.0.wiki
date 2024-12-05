@@ -8,7 +8,7 @@ Tutorial 1 showcases the functionality of PLM and PCG to create a simple membran
 
 <div style="display: flex;">
   <div style="margin-right: 20px;">
-    <img src="example.png" alt="Example Image" width="300">
+    <img src="[example.png](https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b)" alt="Example Image" width="300">
   </div>
   <div>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
