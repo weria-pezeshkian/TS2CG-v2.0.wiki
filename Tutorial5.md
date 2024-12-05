@@ -153,12 +153,12 @@ TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8  -rescalefactor 4 4 4
 To place a circular lipid domain with domain ID 1 and a radius of 4 around protein1, execute the following commands (r specifies the radius, d the domain, and T the inclusion type as specified in the inclusions):
 
 ```
-TS2CG DAI -p point -r 4 -d 1 -T 1 
+TS2CG DAI -p point -r 4 -d 1 -t 1 
 ```
 For domain 2 around protein2, execute the command again:
 
 ```
-TS2CG DAI -p point -r 4 -d 2 -T 2 
+TS2CG DAI -p point -r 4 -d 2 -t 2 
 ```
 This will update the point folder and place a circular domain with domain ID 2 and a radius of 4 around protein2. 
 
