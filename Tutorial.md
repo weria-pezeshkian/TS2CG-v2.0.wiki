@@ -9,7 +9,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="100" height="50" style="border: 2px solid gray; padding: 5px;"></td>
+    <td><img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="200" height="100" style="border: 2px solid gray; padding: 5px;"></td>
     <td style="border: none;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></td>
   </tr>
 </table>
