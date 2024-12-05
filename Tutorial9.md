@@ -1,3 +1,5 @@
+The files needed for the tutorial can be manually downloaded [here](link).
+
 This is the notebook for Tutorial 9 of TS2CG, each python and **PCG** cell can be directly moved to a Jupiter notebook to test the steps. In this tutorial, we will use the base features of the point class in Python, which modifies the point folder created by **PLM**. After each modification, we can update the **point** folder and run **PCG** to obstain a structure.
 
 We will read in a membrane, explore the different methods to access different parts of the folder, and modify some inclusions, exclusions, and domains.
