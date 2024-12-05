@@ -13,7 +13,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
     <td style="border: none;"><strong>Tutorial 1: Creating a Simple Vesicle</strong></td>
   </tr>
 </table>
-(Tutorial1)
+[here](Tutorial1)
 
 
 
