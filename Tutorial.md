@@ -7,7 +7,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 
 
 
-| <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="250" height="100"> | **Tutorial 1: Creating a Simple Vesicle** |
+| <img src="https://github.com/user-attachments/assets/3e02976d-f558-43e0-af8b-0151ebb1779b" alt="Tutorial Image" width="230" height="100"> | **Tutorial 1: Creating a Simple Vesicle** |
 |:--:|:--:|
 
 
