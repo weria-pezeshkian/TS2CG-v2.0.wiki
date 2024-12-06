@@ -2,7 +2,7 @@
 
 This tutorial is divided into two parts. In the first part you will use the input files from tutorial 4 to build a system and easily add more proteins to the system. Whereas, in the second part you build a curved membrane and place the proteins based on curvature (similarly to tutorial 7). 
 
-** 8-1 Add more proteins **
+** **8-1 Add more proteins** **
 
 **Step 1: Generate point folder**
 Use the following command to generate the point folder. 
