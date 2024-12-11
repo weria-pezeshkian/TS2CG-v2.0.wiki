@@ -10,7 +10,7 @@ Start by selecting the **Sphere.tsi** file. Open it with a text editor to fami
 2. **Triangles** define the connections between vertices, forming the surfaces or mesh elements in the simulation. Each triangle references three vertices.
 3. **Inclusions** represent proteins or other molecular entities, with information about their position, type, and associated vertex.
 
-The first step in converting (backmapping) a TS file into a coarse-grained (CG) structure is to increase the number of vertices using a pointillism operation, which PLM performs. Use **TS2CG PLM -h** for available flags. During this step, the two monolayers are also generated.
+The first step in converting (backmapping) a TS file into a coarse-grained (CG) structure is to increase the number of vertices using a pointillism operation, which PLM performs. During this step, the two monolayers are also generated.
 
 The command to run this step is:
 
@@ -24,6 +24,7 @@ This command reads the **.tsi** file and extends the structure based on the spec
 2. A folder that can be read by the CG Membrane Builder (PCG) script (further details provided in the following)
 
 In the **pointvisualization_data** folder, you will find GROMACS-compatible structure files (**.gro**) for both the upper and lower monolayers, along with their respective topology files (**.top**). Additionally, you will find files compatible with common visualization software like ParaView and VMD.
+You can use **TS2CG PLM -h** for available flags.
 
 The second step in creating a vesicle is to place lipids on the generated points using **PCG**. To do this, you'll need to create a **.str** file that defines the lipid composition for both monolayers. Using any text editor, create an **input.str** file and include the following content: 
 
