@@ -10,7 +10,7 @@ Start by selecting the **Sphere.tsi** file. Open it with a text editor to fami
 2. **Triangles** define the connections between vertices, forming the surfaces or mesh elements in the simulation. Each triangle references three vertices.
 3. **Inclusions** represent proteins or other molecular entities, with information about their position, type, and associated vertex.
 
-The first step in converting (backmapping) a TS file into a coarse-grained (CG) structure is to increase the number of vertices using a pointillism operation, which PLM performs. During this step, the two monolayers are also generated.
+The first step in converting (backmapping) a TS file into a coarse-grained (CG) structure is to increase the number of vertices using a pointillism operation, which PLM performs. Use **TS2CG PLM -h** for available flags. During this step, the two monolayers are also generated.
 
 The command to run this step is:
 
