@@ -10,7 +10,7 @@ Use the following command to generate the point folder.
 ```
 TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4
 ```
-Since you are using the input files from Tutorial 4 the output from **PLM** will contain three proteins in total, two of type 1 and one protein of type 2. This can be seen in **point/IncData.dat**.
+Since you are using the input files from Tutorial 4, the output from **PLM** will contain three proteins in total, two of type 1 and one protein of type 2. This can be seen in **point/IncData.dat**.
 
 ```
 < Inclusion NoInc       3   >
