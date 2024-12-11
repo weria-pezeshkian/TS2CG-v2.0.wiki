@@ -23,7 +23,7 @@ Since you are using the input files from Tutorial 4, the output from **PLM** wil
 **Step 2: Add more proteins**
 
 In tutorial 4 you would now use **TS2CG PCG** to build the system but in this tutorial, you include one more step, **TS2CG INU**.
-Use **TS2CG INU -h** for available flags. This function will modify the point older by adding more proteins of your choice. For example, to add three proteins of type 1 in the outer leaflet you can run the following command:  
+Use **TS2CG INU -h** for available flags. This function will modify the point folder by adding more proteins of your choice. For example, to add three proteins of type 1 in the outer leaflet you can run the following command:  
 
 ```
 TS2CG INU -p point -n 3 -t 1 -r 5 -o point_new -l outer 
@@ -41,7 +41,7 @@ TS2CG INU -p point_new -n 2 -t 2 -r 5 -o point_new2 -l outer
 
 **NOTE:** Different values of the **–-radius** flag will alter the number of available positions to place proteins, larger radius will result in fewer protein positions. 
 
-This command will modify **point_new** by adding two more proteins of type 2 in the outer leaflet and create a un updated folder called **point_new2** containing the total amount of proteins. 
+This command will modify **point_new** by adding two more proteins of type 2 in the outer leaflet and create a updated folder called **point_new2** containing the total amount of proteins. 
 In total the system now contains five proteins of type 1 and three proteins of type 2. Number of proteins and corresponding type can be seen in **point_new2/IncData.dat**.
 
 ```
