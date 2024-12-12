@@ -30,7 +30,7 @@ TS2CG INU -p point -n 3 -t 1 -r 5 -o point_new -l outer
 ```
 This command will modify **point** folder and save the updated point folder as **point_new**. 
 
-**Step 3: Add more proteins of a different type **
+**Step 3: Add more proteins of a different type**
 
 Now we also want to add some of protein of type 2 by modifying the **point_new**. 
 Execute the following command: 
@@ -64,6 +64,7 @@ Finally, in this step you will use **PCG** as done in previous tutorials but wit
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./point_new2 -incdirtype Local -defout system 
 ```
+
 The system can now be visualized using VMD or similar software where the eight proteins can be seen as part of the membrane. 
 
 A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1** folder. This script will execute the commands presented above and it will run the TS2CG output using GROMACS. 
