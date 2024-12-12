@@ -28,7 +28,7 @@ Use **TS2CG INU -h** for available flags. This function will modify the point fo
 ```
 TS2CG INU -p point -n 3 -t 1 -r 5 -o point_new -l outer 
 ```
-This command will modify **point** folder and save the updated point folder as **point_new**. 
+This command will modify **point** folder and save the updated **point** folder as **point_new**. 
 
 **Step 3: Add more proteins of a different type**
 
