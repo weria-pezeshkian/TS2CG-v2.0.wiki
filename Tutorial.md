@@ -53,36 +53,3 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial10" style="text-decoration: none; color: inherit;"><strong>Tutorial 10: Simulating a Membrane</strong></a></td>
   </tr>
 </table>
-
-
-
-
-- **Tutorial 7: Placing Lipids Based on Favored Curvature**
-
-Tutorial 7 uses the interplay between running PCG, DOP, and again PCG to create a fixed shape membrane and place lipids according to a curvature preference.
-
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial7).
-
-- **Tutorial 8**
-
-Tutorial 8 uses the INU manipulation tool to change the number of inclusions after the fact starting from a membrane vesicle with inclusions as interpreted by PLM.
-
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial8).
-
-- **Tutorial 9**
-
-Tutorial 9 uses the PUC class for a specialized and custom modification of the domains to place lipids. The tutorial explains the loading of the point folder into the python object in a jupyter-like framework. This is a more advanced tutorial and basic knowledge of jupyter and python is required.
-
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial9).
-
-- **Tutorial 10: Simulating a Membrane**
-
-Tutorial 10 highlights an example workflow of simulating a fixed shape membrane in gromacs and showcases the SOL tool to solvate the system. A full example workflow including minimization, equilibration and a short production simulation is shown.
-
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial10).
-
-- **Tutorial 11: Simulating a Vesicle**
-
-The final tutorial 11 shows an example workflow of simulating a membrane vesicle in gromacs and solvating it with SOL. The tutorial also contains the workflow to balance solvent on the inside and outside of the vesicle.
-
-The files needed for the tutorial can be manually downloaded [here](link). The instruction chapter can be found [here](Tutorial11).
