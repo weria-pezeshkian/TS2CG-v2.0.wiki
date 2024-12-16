@@ -37,7 +37,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
 <tr>
   <td>
     <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-8">
-      <img src="https://github.com/user-attachments/assets/a47373eb-10e7-4d4b-a347-a16b26a98962" alt="Tutorial 8 Image" width="250" height="100">
+      <img src="https://github.com/user-attachments/assets/cd80777c-875e-4a9d-9130-7adaf0bab035" alt="Tutorial 8 Image" width="250" height="100">
     </a>
   </td>
   <td>
@@ -46,8 +46,6 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
     </a>
   </td>
 </tr>
-
-
 
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial10"><img src="https://github.com/user-attachments/assets/97d54cb9-ebae-48c5-b803-10833f33aaea" alt="Tutorial 10 Image" width="250" height="100"></a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial10" style="text-decoration: none; color: inherit;"><strong>Tutorial 10: Simulating a Membrane</strong></a></td>
