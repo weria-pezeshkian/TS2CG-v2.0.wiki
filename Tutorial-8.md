@@ -72,7 +72,8 @@ A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1*
 **1. Energy Minimization without Solvent:** Conduct a standard energy minimization, excluding solvent from the system. 
 **2. Short Equilibration without Solvent:** Run a brief equilibration step without solvent.  
 
-![tut8-1](https://github.com/user-attachments/assets/46f8fac2-f695-4e21-99b0-cc693616ba5e)
+
+![tut8-1](https://github.com/user-attachments/assets/940c50f2-80d6-4052-b231-b3ad79495993)
 
 
 
