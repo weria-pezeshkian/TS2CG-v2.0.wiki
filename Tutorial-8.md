@@ -111,6 +111,10 @@ TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./poin
 
 You can now visualize the system using VMD or similar software where you see a curved membrane with proteins in or close to the negatively curved region. 
 
+![tut8-2](https://github.com/user-attachments/assets/3d9ccdf6-fa0c-4e98-b729-f3687f00757f)
+
+
+
 A script named **run_tut8_SmallCurved.sh** is available in the **tut8/outputs/part2** folder. This script will execute the commands presented above and it will run the TS2CG output using GROMACS. 
 
 **1. Energy Minimization without Solvent:** Conduct a standard energy minimization, excluding solvent from the system. 
