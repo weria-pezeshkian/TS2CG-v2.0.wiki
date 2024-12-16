@@ -33,6 +33,22 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial7" style="text-decoration: none; color: inherit;"><strong>Tutorial 7: Placing Lipids Based on Favored Curvature</strong></a></td>
   </tr>
   <tr>
+
+<tr>
+  <td>
+    <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-8">
+      <img src="https://github.com/user-attachments/assets/940c50f2-80d6-4052-b231-b3ad79495993" alt="Tutorial 8 Image" width="250" height="100">
+    </a>
+  </td>
+  <td>
+    <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-8" style="text-decoration: none; color: inherit;">
+      <strong>Tutorial 8: Add More Proteins and Place Proteins based on Curvature</strong>
+    </a>
+  </td>
+</tr>
+
+
+
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial10"><img src="https://github.com/user-attachments/assets/97d54cb9-ebae-48c5-b803-10833f33aaea" alt="Tutorial 10 Image" width="250" height="100"></a></td>
     <td><a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial10" style="text-decoration: none; color: inherit;"><strong>Tutorial 10: Simulating a Membrane</strong></a></td>
   </tr>
