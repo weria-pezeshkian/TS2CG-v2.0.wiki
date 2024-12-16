@@ -123,3 +123,5 @@ A script named **run_tut8_SmallCurved.sh** is available in the **tut8/outputs/pa
 **2. Short Equilibration without Solvent:** Run a brief equilibration step without solvent.  
 
 
+
+
