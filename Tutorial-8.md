@@ -72,6 +72,10 @@ A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1*
 **1. Energy Minimization without Solvent:** Conduct a standard energy minimization, excluding solvent from the system. 
 **2. Short Equilibration without Solvent:** Run a brief equilibration step without solvent.  
 
+![tut8-1](https://github.com/user-attachments/assets/46f8fac2-f695-4e21-99b0-cc693616ba5e)
+
+
+
 **8-2: Place proteins based on curvature**
 
 **Step 1: Generate point folder**
