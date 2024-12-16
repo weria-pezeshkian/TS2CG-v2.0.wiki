@@ -73,7 +73,8 @@ A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1*
 **2. Short Equilibration without Solvent:** Run a brief equilibration step without solvent.  
 
 
-![tut8-1](https://github.com/user-attachments/assets/940c50f2-80d6-4052-b231-b3ad79495993)
+![tut8-1](https://github.com/user-attachments/assets/a47373eb-10e7-4d4b-a347-a16b26a98962)
+
 
 
 
