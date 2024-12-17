@@ -8,7 +8,7 @@ This tutorial is divided into two parts. In the first part you will use the inpu
 Use the following command to generate the point folder. 
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4  -o point_vesicle
 ```
 Since you are using the input files from Tutorial 4, the output from **PLM** will contain three proteins in total, two of type 1 and one protein of type 2. This can be seen in **point/IncData.dat**.
 
