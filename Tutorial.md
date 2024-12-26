@@ -106,7 +106,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
       </a>
     </td>
     <td>
-      <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9" style="text-decoration: none; color: inherit;"iuygfdfghyuio0o][poig[ozx[\
+      <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9" style="text-decoration: none; color: inherit;"
         <strong>Tutorial 9: Advanced Membrane Simulations</strong>
       </a>
     </td>
