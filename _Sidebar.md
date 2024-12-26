@@ -10,5 +10,5 @@
   - [Tutorial 6: Fixed Shapes](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-6)
   - [Tutorial 7: Placing Lipids Based on Favored Curvature](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-7)
   - [Tutorial 8: Adding and Placing Proteins Based on Curvature](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-8)
-  - [Tutorial 9: Advanced Membrane Simulations](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9)
+  - [Tutorial 9: Membrane Modifications](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9)
   - [Tutorial 10: Simulating a Membrane](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-10)
