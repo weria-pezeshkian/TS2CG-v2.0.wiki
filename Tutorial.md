@@ -18,7 +18,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-2">
-        <img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial 2 Image" width="200" height="100">
+        <img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial 2 Image" width="200" height="75">
       </a>
     </td>
     <td>
@@ -30,7 +30,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-3">
-        <img src="https://github.com/user-attachments/assets/bb2e5ac0-a023-4a9a-84ad-2a8d369390e9" alt="Tutorial 3 Image" width="200" height="100">
+        <img src="https://github.com/user-attachments/assets/bb2e5ac0-a023-4a9a-84ad-2a8d369390e9" alt="Tutorial 3 Image" width="200" height="75">
       </a>
     </td>
     <td>
@@ -42,7 +42,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-4">
-        <img src="https://github.com/user-attachments/assets/227d143b-00bd-4e71-a009-e7422e116a6b" alt="Tutorial 4 Image" width="200" height="100">
+        <img src="https://github.com/user-attachments/assets/227d143b-00bd-4e71-a009-e7422e116a6b" alt="Tutorial 4 Image" width="200" height="75">
       </a>
     </td>
     <td>
@@ -54,7 +54,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-5">
-        <img src="https://github.com/user-attachments/assets/6d2f4e3a-0520-4598-a5e9-12c417eebfde" alt="Tutorial 5 Image" width="200" height="100">
+        <img src="https://github.com/user-attachments/assets/6d2f4e3a-0520-4598-a5e9-12c417eebfde" alt="Tutorial 5 Image" width="200" height="75">
       </a>
     </td>
     <td>
