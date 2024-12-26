@@ -1,7 +1,7 @@
 - [Home](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki)
 - [About TS2CG](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/About-TS2CG)
   - [User Manual: version 2](User-Manual-for-version-2)
-- **Tutorials**
+- [Tutorials](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial)
   - [Tutorial 1: Creating a Simple Vesicle](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-1)
   - [Tutorial 2: Creating Lipid Mixture](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-2)
   - [Tutorial 3: Membrane Domains](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-3)
