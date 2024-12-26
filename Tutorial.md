@@ -101,20 +101,19 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   </tr>
   <tr>
     <td>
-
-      <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9">
-        <img src="(https://github.com/user-attachments/assets/cc4d0fb4-5f37-4f50-b76e-db2f3f347208)"
- width="200" height="100">
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9" style="text-decoration: none; color: inherit;">
-        <strong>Tutorial 9: Advanced Membrane Simulations</strong>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
+<tr>
+  <td>
+    <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9">
+      <img src="https://github.com/user-attachments/assets/cc4d0fb4-5f37-4f50-b76e-db2f3f347208" 
+           alt="Tutorial 9 Image" width="200" height="100">
+    </a>
+  </td>
+  <td>
+    <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-9" style="text-decoration: none; color: inherit;">
+      <strong>Tutorial 9: Advanced Membrane Simulations</strong>
+    </a>
+  </td>
+</tr>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-10">
         <img src="https://github.com/user-attachments/assets/97d54cb9-ebae-48c5-b803-10833f33aaea" alt="Tutorial 10 Image" width="200" height="75">
       </a>
