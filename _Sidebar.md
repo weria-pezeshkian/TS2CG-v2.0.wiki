@@ -1,7 +1,14 @@
-# Wiki Navigation
-
 - [Home](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki)
 - [About TS2CG](https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/About-TS2CG)
   - [User Manual: version 2](User-Manual-for-version-2)
 - **Tutorials**
-  - [Tutorials](Tutorials-with-version-1)
+  - [Tutorial 1: Creating a Simple Vesicle](Tutorial1)
+  - [Tutorial 2: Creating Lipid Mixture](Tutorial2)
+  - [Tutorial 3: Membrane Domains](Tutorial3)
+  - [Tutorial 4: Adding Protein to the Membrane](Tutorial4)
+  - [Tutorial 5: Protein with a Specific Domain](Tutorial5)
+  - [Tutorial 6: Fixed Shapes](Tutorial6)
+  - [Tutorial 7: Placing Lipids Based on Favored Curvature](Tutorial7)
+  - [Tutorial 8: Adding and Placing Proteins Based on Curvature](Tutorial-8)
+  - [Tutorial 9: Advanced Membrane Simulations](Tutorial9)
+  - [Tutorial 10: Simulating a Membrane](Tutorial10)
