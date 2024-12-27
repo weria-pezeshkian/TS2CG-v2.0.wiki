@@ -17,7 +17,7 @@ After this step, the system is ready for further simulation or analysis.
 
 A script named **run_tut10_1.sh** is provided to automate the solvation of the 1D Fourier-shaped POPC membrane and the subsequent simulations using GROMACS. The script follows these steps:
 1. Standard energy minimization
-2. Equilibration (with lipid head groups restrained during the first two steps)
+2. Equilibration (with lipid head groups restrained)
 3. Production run
 
 ![tut10-1](https://github.com/user-attachments/assets/c97ad466-1df6-4403-a7ac-23e0b0edc805)
