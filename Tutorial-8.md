@@ -71,12 +71,12 @@ The system can now be visualized using VMD or similar software where the eight p
 
 A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1** folder. This script will execute the commands presented above and it will run the TS2CG output using GROMACS. 
 
-**1. Energy Minimization without Solvent:** Conduct a standard energy minimization, excluding solvent from the system. 
-**2. Short Equilibration without Solvent:** Run a brief equilibration step without solvent.  
+1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 
+2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 ![tut8-1](https://github.com/user-attachments/assets/a47373eb-10e7-4d4b-a347-a16b26a98962)
-**Fig. 8.**  
+**Fig. 8-1.** Initial structure of the created POPC vesicle with eight proteins (left), and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD. 
 
 
 
