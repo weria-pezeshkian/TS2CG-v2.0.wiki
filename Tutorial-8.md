@@ -76,7 +76,7 @@ A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1*
 
 
 ![tut8-1](https://github.com/user-attachments/assets/a47373eb-10e7-4d4b-a347-a16b26a98962)
-
+**Fig. 8.**  
 
 
 
