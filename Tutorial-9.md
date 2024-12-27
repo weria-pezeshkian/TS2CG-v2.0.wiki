@@ -76,6 +76,7 @@ point.save()
 As we can see, we have added another protein of type 2 to our vesicle.
 
 ![1](https://github.com/user-attachments/assets/3a872ad6-6498-43f2-af2e-637947a01740)
+**Fig. 9-1.** 
 
 But, similarly to tutorial 4, lipids are in the transport protein, which was fixed via exclusions in the earlier tutorial. Let's add exclusions here as well.
 
@@ -111,6 +112,7 @@ point.exclusions.get_all()
 We have successfully removed the lipids from inside the protein by overlaying the exclusions.
 
 ![2](https://github.com/user-attachments/assets/46670139-a93f-4578-a4ec-29a835469d27)
+**Fig. 9-2.** 
 
 Now, let's add a secondary domain, somewhere.
 
@@ -143,5 +145,6 @@ In order to receive a output from PCG, we need to update the input.str and tell 
 This places POPE lipids accordingly.
 
 ![3](https://github.com/user-attachments/assets/cc4d0fb4-5f37-4f50-b76e-db2f3f347208)
+**Fig. 9-3.** 
 
 With this, we have used the point folder manipulator class in TS2CG to change the inclusions, the exclusions, and the domain composition on the fly and tailored to our needs.
