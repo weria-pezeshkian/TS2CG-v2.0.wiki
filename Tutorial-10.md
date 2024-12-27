@@ -21,7 +21,7 @@ A script named **run_tut10_1.sh** is provided to automate the solvation of the 1
 3. Production run
 
 ![tut10-1](https://github.com/user-attachments/assets/c97ad466-1df6-4403-a7ac-23e0b0edc805)
-**Fig. 10-1.** Solvated 1D Fourier-shaped POPC membrane using TS2CG (left), and after simulation using GROMACS (right).
+**Fig. 10-1.** Solvated 1D Fourier-shaped POPC membrane using TS2CG (left), and after simulation using GROMACS (right). Visualized with VMD.
 
 Upon completing the production run, you will observe that the system transitions into a flat bilayer, as expected. This is where introducing a “Wall,” as discussed in the second part of Tutorial 6, becomes useful.
 
@@ -30,4 +30,4 @@ To proceed, use **SOL** again to solvate the equilibrated (in vacuum) 1D Fourier
 
 
 ![tut10-2-freez](https://github.com/user-attachments/assets/97d54cb9-ebae-48c5-b803-10833f33aaea)
-**Fig. 10-2.** Solvated 1D Fourier-shaped POPC membrane with a wall using TS2CG (left), and after simulation using GROMACS (right).
+**Fig. 10-2.** Solvated 1D Fourier-shaped POPC membrane with a wall using TS2CG (left), and after simulation using GROMACS (right). Visualized with VMD.
