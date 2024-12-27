@@ -82,6 +82,8 @@ This will generate **system.top** and **system.gro** files. The **system.top** f
 
 ![tut7](https://github.com/user-attachments/assets/f862dc71-89d6-489c-8f53-13951899649c)
 
+**Fig. 7.** Cardiolipin (CDL0) lipids (magenta) localized in negatively curved membrane regions
+
 > ---
 > **NOTE:**
 > 
