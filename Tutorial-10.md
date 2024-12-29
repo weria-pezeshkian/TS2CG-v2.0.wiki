@@ -1,6 +1,6 @@
 ## Tutorial 10: Simulating a Membrane
 
-The files needed for the tutorial can be manually downloaded [here](link).
+The files needed for the tutorial can be manually downloaded [here](https://github.com/weria-pezeshkian/TS2CG-v2.0/tree/master/Tutorials/tut10).
 
 In this tutorial, we will solvate the 1D Fourier-shaped POPC bilayer obtained from Tutorial 6 after vacuum equilibration using the **SOL** tool and then run the solvated system with GROMACS. For this, you will need the **eq_v.gro** and **system.top** files from Tutorial 6.
 
