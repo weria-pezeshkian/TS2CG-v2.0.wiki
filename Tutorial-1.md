@@ -4,7 +4,7 @@ The files needed for the tutorial can be manually downloaded [here](https://gith
 
 This tutorial will create a vesicle using a simple TS file (sphere). We chose this shape because it is small and can be easily run on your local machines. However, the same method applies to other TS files as well.
 
-Start by selecting the **Sphere.tsi** file. Open it with a text editor to familiarize yourself with its structure. The **.tsi** file is an output file from DTS (Discrete Triangulation Simulation). It contains structural data about the simulation, including information on vertices, triangles, and the positions of proteins or other molecules. Specifically, the file includes:
+Start by selecting the **Sphere.tsi** file. Open it with a text editor to familiarize yourself with its structure. The **.tsi** file is an output file from DTS (Dynamically Triangulated Surface). It contains structural data about the simulation, including information on vertices, triangles, and the positions of proteins or other molecules. Specifically, the file includes:
 
 1. **Vertices** represent points in space, typically defining the geometry of the simulated system. Each vertex includes its coordinates (x, y, z) and a domain identifier.
 2. **Triangles** define the connections between vertices, forming the surfaces or mesh elements in the simulation. Each triangle references three vertices.
@@ -15,7 +15,7 @@ The first step in converting (backmapping) a TS file into a coarse-grained (CG) 
 The command to run this step is:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4    4    4 
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4   4   4 
 ```
 
 This command reads the **.tsi** file and extends the structure based on the specified rescaling factors (Note: in the previous version, the rescalefactor had only one value). The output consists of two folders:
