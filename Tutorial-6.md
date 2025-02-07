@@ -79,6 +79,7 @@ In the **tut6** folder, there is a script named **run_tut6_1.sh**. This script g
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
 
+![6-1_new](https://github.com/user-attachments/assets/cb5ea066-474a-4958-bf6c-81b62d8089ad)
 
 ![tut6-1](https://github.com/user-attachments/assets/d4e25a72-698d-4572-a718-536cfbe6eeb4)
 
