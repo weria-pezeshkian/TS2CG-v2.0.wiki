@@ -81,7 +81,6 @@ In the **tut6** folder, there is a script named **run_tut6_1.sh**. This script g
 
 ![6-1_new](https://github.com/user-attachments/assets/cb5ea066-474a-4958-bf6c-81b62d8089ad)
 
-![tut6-1](https://github.com/user-attachments/assets/d4e25a72-698d-4572-a718-536cfbe6eeb4)
 
 **Fig. 6-1.** Initial structure of the 1D Fourier-shaped POPC membrane (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
