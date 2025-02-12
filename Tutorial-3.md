@@ -116,8 +116,8 @@ Similarly, to create a circular domain for domain 2:
 ```
 TS2CG DAI -p point -r 5 -d 2 -dummy 30
 ```
-This will update the point folder and place a circular domain with domain ID 2 a radius of 5 around point 30.
-Note, that if the circle for domain 2 overlaps a circle for domain 1, it will here overwrite the domain 1.
+This will update the point folder and place a circular domain with domain ID 2 and a radius of 5 around point 30.
+Note that if the circle for domain 2 overlaps a circle for domain 1, it will overwrite domain 1.
 
 After defining the domains, place the lipids using the **.str** file with the following command:
 
