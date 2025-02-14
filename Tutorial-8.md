@@ -64,10 +64,10 @@ In total the system now contains five proteins of type 1 and three proteins of t
 Finally, in this step you will use **PCG** as done in previous tutorials but with **point_new2** provided by **INU** in the previous step.
 
 ```
-TS2CG PCG -str input_vesicle.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./point_vesicle_new2 -incdirtype Local -defout system_vesicle
+TS2CG PCG -str input_vesicle.str -Bondlength 0.2 -LLIB "./files/Martini3.LIB" -dts ./point_vesicle_new2 -incdirtype Local -defout system_vesicle
 ```
 
-The system can now be visualized using VMD or similar software where the eight proteins can be seen as part of the membrane. 
+The system can now be visualized using VMD or similar software, where the eight proteins can be seen as part of the membrane. 
 
 A script named **run_tut8_Vesicle.sh** is available in the **tut8/outputs/part1** folder. This script will execute the commands presented above and it will run the TS2CG output using GROMACS. 
 
@@ -98,7 +98,7 @@ In this tutorial you will place the proteins in the negatively curved region by 
 Execute **INU** by using the following command:
 
 ```
-TS2CG INU -p point -n 10 -t 1 -r 5 -c -0.5 -k 100 -o point_new -l both
+TS2CG INU -p point_SmallCurved -n 10 -t 1 -r 5 -c -0.5 -k 100 -o point_SmallCurved_new -l both 
 ```
 The modifications will be saved in a new point folder called **point_new**.
  
@@ -109,7 +109,7 @@ The modifications will be saved in a new point folder called **point_new**.
 Finally, build the bilayer by executing the following command:
 
 ```
-TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "./files/Martini3.LIB" -dts ./point_new -incdirtype Local -defout system_SmallCurved
+TS2CG PCG -str input_SmallCurved.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -dts ./point_SmallCurved_new -incdirtype Local -defout system_SmallCurved
 ```
 
 You can now visualize the system using VMD or similar software, where you see a curved membrane with proteins in or close to the negatively curved region. 
