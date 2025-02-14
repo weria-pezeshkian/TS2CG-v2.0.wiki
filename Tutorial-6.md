@@ -11,7 +11,7 @@ Cylinder                                     1D F
 ShapeType    Cylinder                        ShapeType    1D_PBC_Fourier 
 Box    40    40    40                        Box    30    10    20
 Density      2                               Density      3     1
-Thickness    4                               Thickness    4     
+Thickness    3.8                             Thickness    3.8     
 Radius       12                              WallRange    0     1    0    1  
 End                                          Mode         1.5   1    0
                                              Mode         2.5   2    0  
@@ -21,7 +21,7 @@ Sphere                                       F
 ShapeType    Sphere                          ShapeType    Flat         
 Box    40    40    40                        Box    40    40    40
 Density      2                               Density      2     2
-Thickness    4                               Thickness    4  
+Thickness    3.8                             Thickness    3.8  
 WallDensity  1      1                        WallRange    0     1    0    1
 DL           0.2                             End
 Radius       15                                           
