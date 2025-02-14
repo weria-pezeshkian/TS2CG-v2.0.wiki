@@ -102,17 +102,17 @@ TS2CG INU -p point -n 10 -t 1 -r 5 -c -0.5 -k 100 -o point_new -l both
 ```
 The modifications will be saved in a new point folder called **point_new**.
  
-**Step 3: Build a curved bilayer membrane based on modified point folder using PCG**
+**Step 3: Build a curved bilayer membrane based on the modified point folder using PCG**
 
 **Step 4: Build a bilayer based on modified point folder using PCG**
 
 Finally, build the bilayer by executing the following command:
 
 ```
-TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./point_new -incdirtype Local -defout system_SmallCurved
+TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "./files/Martini3.LIB" -dts ./point_new -incdirtype Local -defout system_SmallCurved
 ```
 
-You can now visualize the system using VMD or similar software where you see a curved membrane with proteins in or close to the negatively curved region. 
+You can now visualize the system using VMD or similar software, where you see a curved membrane with proteins in or close to the negatively curved region. 
 
 ![tut8-2](https://github.com/user-attachments/assets/3d9ccdf6-fa0c-4e98-b729-f3687f00757f)
 **Fig. 8-2.** Initial structure of the bilayer membrane with proteins positioned in negatively curved regions (left), and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD. 
