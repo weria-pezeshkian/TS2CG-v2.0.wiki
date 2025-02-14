@@ -109,8 +109,6 @@ A script named **run_tut4.sh** is available in the **tut4** folder. This script 
 1. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 2. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
-
-![tut4](https://github.com/user-attachments/assets/227d143b-00bd-4e71-a009-e7422e116a6b)
-
+![tut4](https://github.com/user-attachments/assets/ea18639a-da62-4d3a-becf-78a6a815c297)
 **Fig. 4.** Initial structure of the created POPC vesicle containing three proteins (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 > 
