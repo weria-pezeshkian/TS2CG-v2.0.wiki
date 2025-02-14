@@ -86,10 +86,7 @@ You can find a script named **run_tut3_1.sh** in the **tut3** folder. This scrip
 2. **Energy Minimization without Solvent**: Conduct a standard energy minimization, excluding solvent from the system.
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
-
-
-![tut3-1](https://github.com/user-attachments/assets/bb2e5ac0-a023-4a9a-84ad-2a8d369390e9)
-
+![tut3-1](https://github.com/user-attachments/assets/200bea92-449a-4d01-9cc8-9bc925f613ab)
 **Fig. 3-1.** Initial structure of the created vesicle with POPC/DOPC/POPE domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
@@ -128,7 +125,7 @@ TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout syst
 
 This will generate the final coarse-grained structure, incorporating the lipid domains defined in the previous steps. It can be simulated as shown in the first part of this tutorial (**run_tut3_2.sh**). 
 
-![tut3-2](https://github.com/user-attachments/assets/eda07986-044e-411e-9991-411b77ecef71)
+![tut3-2](https://github.com/user-attachments/assets/63181f2b-b7f1-444c-bd0d-2df1b1bee018)
 **Fig. 3-2.** Initial structure of the created vesicle with POPC/DOPC/POPE circular domains  (left) and the vesicle after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
