@@ -75,7 +75,7 @@ In this final step, you will use **PCG** as done in previous tutorials, but with
 Execute the following **PCG** command to build the membrane:
 
 ```
-TS2CG PCG -dts point -str input_DOP.str -LLIB ./files/Martini3.LIB
+TS2CG PCG -dts point -str input_DOP.str -LLIB ./files/Martini3.LIB -defout system
 ```
 
 This will generate **system.top** and **system.gro** files. The **system.top** file can be visualized using VMD or any other preferred visualization software. The cardiolipin (CDL0) lipids should now be positioned in the negatively curved regions of the membrane, as shown in the image below, where CDL0 is represented in magenta.
