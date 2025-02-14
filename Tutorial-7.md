@@ -38,7 +38,7 @@ End
 Start by using the command below to obtain a **point** folder containing two files called **InnerBM.dat** and **OuterBM.dat** for our 1D_Fourier shape:
 
 ```
-TS2CG PCG -str input.str -function analytical_shape -WPointDir 
+TS2CG PCG -str input.str -function analytical_shape -defout system -WPointDir 
 ```
 
 **Step 2. Modify the point folder using DOP**
