@@ -102,12 +102,12 @@ Use **Sphere_2.tsi** without adding any lipid domains and execute **PLM** with
 ```
 TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8 -rescalefactor 4   4   4
 ```
-Next, identify the beads on which you want to create lipid domains. In this example, point [5, 22] is selected for domain 1 and point [30] for domain 2, while all other points remain in domain 0. 
+Next, identify the beads on which you want to create lipid domains. In this example, points [5, 22] are selected for domain 1 and point [30] for domain 2, while all other points remain in domain 0. 
 
-To create a circular lipid domain with domain ID 1 and a radius of 4 around points [5, 22], execute the following command:
+To create a circular lipid domain with domain ID 1 and an example radius of 4 around points [5, 22], execute the following command:
 
 ```
-TS2CG DAI -p point -r 4 -d 1 -dummy 5, 22
+TS2CG DAI -p point -r 4 -d 1 -dummy 5,22
 ```
 
 r specifies the radius of the circular domain around the points, and d tells the DAI program to populate it with domain 1.
