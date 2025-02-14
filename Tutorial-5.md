@@ -72,8 +72,7 @@ To complete the setup, follow these steps:
 	* Change the first line in each file to match the desired protein names: **protein1** for **P1.gro** and **protein2** for **P2.gro**.
 
 2. Include Protein Files in the **input.str**:
-	 * Add the names of the **.gro** files for each protein at the top of the **input.str** file, within the [Protein List] section.
-	 * Define the proteins by adding information on their placement.
+	 * Add the names of the **.gro** files for each protein at the top of the **input.str** file.
 
 3. Define the proteins in the **input.str**:
 	 * The [Protein List] section begins and ends with header and footer lines to mark the section.
