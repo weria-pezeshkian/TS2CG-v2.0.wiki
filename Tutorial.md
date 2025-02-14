@@ -18,7 +18,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-2">
-        <img src="https://github.com/user-attachments/assets/4ebee38d-253e-4575-96b1-7b9dfc75c674" alt="Tutorial 2 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/034414b0-6c5a-4842-9a27-1db488fb8c78" alt="Tutorial 2 Image" width="200" height="75">
       </a>
     </td>
     <td>
