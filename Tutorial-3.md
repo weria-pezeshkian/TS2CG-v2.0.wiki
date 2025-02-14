@@ -22,7 +22,7 @@ The remaining lines remain unchanged as an empty domain field will default to do
 ---
 >  **NOTE**
 >
->  The line selections above are somewhat arbitrary. For a more precise choice of lines, you can use the > following command:
+>  The line selections above are somewhat arbitrary. For a more precise choice of lines, you can use the following command:
 > ```
 > TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
 > ```
