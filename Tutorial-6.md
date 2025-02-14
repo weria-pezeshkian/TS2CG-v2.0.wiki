@@ -78,9 +78,7 @@ In the **tut6** folder, there is a script named **run_tut6_1.sh**. This script g
 
 3. **Short Equilibration without Solvent**: Run a brief equilibration step without solvent.
 
-
-![6-1_new](https://github.com/user-attachments/assets/cb5ea066-474a-4958-bf6c-81b62d8089ad)
-
+![tut6-1](https://github.com/user-attachments/assets/b1b0152b-e8ec-4aeb-a884-860ac62d3f30)
 
 **Fig. 6-1.** Initial structure of the 1D Fourier-shaped POPC membrane (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
