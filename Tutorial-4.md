@@ -75,7 +75,7 @@ Each intermediate line contains three key pieces of information:
 
 1. The first entry is the protein name as listed in the **.gro** file.
 2. The second entry is the protein type ID, which corresponds to the ID used in the inclusion section of the **.tsi** file.
-3. The third entry specifies how much the proteins should be shifted in the normal direction relative to the membrane surface.
+3. The last entry specifies how much the proteins should be shifted in the normal direction relative to the membrane surface.
 
 The remaining three numbers are not utilized in the current approach. 
 
