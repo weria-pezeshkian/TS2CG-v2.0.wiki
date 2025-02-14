@@ -28,7 +28,7 @@ In tutorial 4 you would now use **TS2CG PCG** to build the system but in this tu
 Use **TS2CG INU -h** for available flags. This function will modify the point folder by adding more proteins of your choice. For example, to add three proteins of type 1 in the outer leaflet you can run the following command:  
 
 ```
-TS2CG INU -p point -n 3 -t 1 -r 5 -o point_new -l outer 
+TS2CG INU -p point_vesicle -n 3 -t 1 -r 5 -o point_vesicle_new -l outer
 ```
 This command will modify **point** folder and save the updated **point** folder as **point_new**. 
 
@@ -38,7 +38,7 @@ Now we also want to add some of protein of type 2 by modifying the **point_new**
 Execute the following command: 
 
 ```
-TS2CG INU -p point_new -n 2 -t 2 -r 5 -o point_new2 -l outer
+TS2CG INU -p point_vesicle_new -n 2 -t 2 -r 5 -o point_vesicle_new2 -l outer 
 ```
 
 **NOTE:** Different values of the **–-radius** flag will alter the number of available positions to place proteins, larger radius will result in fewer protein positions. 
@@ -64,7 +64,7 @@ In total the system now contains five proteins of type 1 and three proteins of t
 Finally, in this step you will use **PCG** as done in previous tutorials but with **point_new2** provided by **INU** in the previous step.
 
 ```
-TS2CG PCG -str input.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./point_new2 -incdirtype Local -defout system 
+TS2CG PCG -str input_vesicle.str -Bondlength 0.2 -LLIB "$files/Martini3.LIB" -dts ./point_vesicle_new2 -incdirtype Local -defout system_vesicle
 ```
 
 The system can now be visualized using VMD or similar software where the eight proteins can be seen as part of the membrane. 
