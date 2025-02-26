@@ -26,14 +26,16 @@ for pre-compiled binaries, source code and installation instructions.
 ```console
 pip3 install TS2CG
 ```
+**Note:** The PyPi repository is not updated during the development process, but will be soon. For now, please install via github as shown below.
+  
 #### Directly from GitHub
 ```console
-pip3 install git+https://github.com/weria-pezeshkian/TS2CG1.2
+pip3 install git+https://github.com/weria-pezeshkian/TS2CG-v2.0
 ```
 #### From source
 ```console
-git clone https://github.com/weria-pezeshkian/TS2CG1.2
-cd TS2CG1.2
+git clone https://github.com/weria-pezeshkian/TS2CG-v2.0
+cd TS2CG-v2.0
 python3 -m venv venv && source venv/bin/activate # Not required, but often convenient.
 pip3 install .
 ```
