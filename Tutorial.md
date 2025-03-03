@@ -18,7 +18,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-2">
-        <img src="https://github.com/user-attachments/assets/034414b0-6c5a-4842-9a27-1db488fb8c78" alt="Tutorial 2 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/034414b0-6c5a-4842-9a27-1db488fb8c78" alt="Tutorial 2 Image" width="175" height="75">
       </a>
     </td>
     <td>
@@ -30,7 +30,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-3">
-        <img src="https://github.com/user-attachments/assets/63181f2b-b7f1-444c-bd0d-2df1b1bee018" alt="Tutorial 3 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/63181f2b-b7f1-444c-bd0d-2df1b1bee018" alt="Tutorial 3 Image" width="175" height="75">
       </a>
     </td>
     <td>
@@ -42,7 +42,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-4">
-        <img src="https://github.com/user-attachments/assets/ea18639a-da62-4d3a-becf-78a6a815c297" alt="Tutorial 4 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/ea18639a-da62-4d3a-becf-78a6a815c297" alt="Tutorial 4 Image" width="175" height="75">
       </a>
     </td>
     <td>
@@ -54,7 +54,7 @@ Welcome to the tutorial of TS2CG1.2. The following tutorials are designed to bri
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-5">
-        <img src="https://github.com/user-attachments/assets/b30bc966-4d48-4db2-b696-61486727a305" alt="Tutorial 5 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/b30bc966-4d48-4db2-b696-61486727a305" alt="Tutorial 5 Image" width="175" height="75">
       </a>
     </td>
     <td>
