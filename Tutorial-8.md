@@ -30,21 +30,21 @@ Use **TS2CG INU -h** for available flags. This function will modify the point fo
 ```
 TS2CG INU -p point_vesicle -n 3 -t 1 -r 5 -o point_vesicle_new -l outer
 ```
-This command will modify **point** folder and save the updated **point** folder as **point_new**. 
+This command will modify the **point** folder and save the updated **point** folder as **point_vesicle_new**. 
 
 **Step 3: Add more proteins of a different type**
 
-Now we also want to add some of protein of type 2 by modifying the **point_new**. 
+Now we also want to add some of the protein of type 2 by modifying the **point_vesicle_new**. 
 Execute the following command: 
 
 ```
 TS2CG INU -p point_vesicle_new -n 2 -t 2 -r 5 -o point_vesicle_new2 -l outer 
 ```
 
-**NOTE:** Different values of the **–-radius** flag will alter the number of available positions to place proteins, larger radius will result in fewer protein positions. 
+**NOTE:** Different values of the **–-radius** flag will alter the number of available positions to place proteins, a larger radius will result in fewer protein positions. 
 
-This command will modify **point_new** by adding two more proteins of type 2 in the outer leaflet and create a updated folder called **point_new2** containing the total amount of proteins. 
-In total the system now contains five proteins of type 1 and three proteins of type 2. Number of proteins and corresponding type can be seen in **point_new2/IncData.dat**.
+This command will modify **point_vesicle_new** by adding two more proteins of type 2 in the outer leaflet and create an updated folder called **point_vesicle_new2** containing the total amount of proteins. 
+In total, the system now contains five proteins of type 1 and three proteins of type 2. The number of proteins and corresponding type can be seen in **point_vesicle_new2/IncData.dat**.
 
 ```
 < Inclusion NoInc 8 >
@@ -59,9 +59,9 @@ In total the system now contains five proteins of type 1 and three proteins of t
            7            2         1555    1.000    0.000    0.000
 ```
 
-**Step 4: Build a bilayer vesicle with proteins based on modified point folder using **PCG****
+**Step 4: Build a bilayer vesicle with proteins based on the modified point folder using **PCG****
 
-Finally, in this step you will use **PCG** as done in previous tutorials but with **point_new2** provided by **INU** in the previous step.
+Finally, in this step you will use **PCG** as done in previous tutorials but with **point_vesicle_new2** provided by **INU** in the previous step.
 
 ```
 TS2CG PCG -str input_vesicle.str -Bondlength 0.2 -LLIB "./files/Martini3.LIB" -dts ./point_vesicle_new2 -incdirtype Local -defout system_vesicle
@@ -93,7 +93,7 @@ TS2CG PLM -TSfile prep/Small_Curved.tsi -bilayerThickness 3.8 -rescalefactor 4 4
 
 **Step 2: Add proteins based on curvature**
 
-In this tutorial you will place the proteins in the negatively curved region by using the following command. You are placing 10 proteins of type 1 where the curvature is negative and we amplify the placement by setting k to a large number namely, 100, and the proteins will be placed in both leaflets. 
+In this tutorial, you will place the proteins in the negatively curved region by using the following command. You are placing 10 proteins of type 1 where the curvature is negative and we amplify the placement by setting k to a large number namely, 100, and the proteins will be placed in both leaflets. 
 
 Execute **INU** by using the following command:
 
@@ -104,7 +104,7 @@ The modifications will be saved in a new point folder called **point_new**.
  
 **Step 3: Build a curved bilayer membrane based on the modified point folder using PCG**
 
-**Step 4: Build a bilayer based on modified point folder using PCG**
+**Step 4: Build a bilayer based on the modified point folder using PCG**
 
 Finally, build the bilayer by executing the following command:
 
