@@ -79,6 +79,7 @@ TS2CG PCG -dts point -str input_DOP.str -LLIB ./files/Martini3.LIB -defout syste
 ```
 
 This will generate **system.top** and **system.gro** files. The **system.top** file can be visualized using VMD or any other preferred visualization software. The cardiolipin (CDL0) lipids should now be positioned in the negatively curved regions of the membrane, as shown in the image below, where CDL0 is represented in magenta.
+![tut7](https://github.com/user-attachments/assets/89f1814e-7cdd-4c72-af1c-6db62baaaf4c)
 
 ![tut7](https://github.com/user-attachments/assets/f862dc71-89d6-489c-8f53-13951899649c)
 **Fig. 7.** Cardiolipin (CDL0) lipids (magenta) localized in negatively curved membrane regions
