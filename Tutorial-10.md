@@ -20,7 +20,7 @@ A script named **run_tut10_1.sh** is provided to automate the solvation of the 1
 2. Equilibration (with lipid head groups restrained)
 3. Production run
 
-![tut10-1](https://github.com/user-attachments/assets/c97ad466-1df6-4403-a7ac-23e0b0edc805)
+![tut10-1](https://github.com/user-attachments/assets/58c75e46-cfbf-4ed8-a8fd-279c404533da)
 **Fig. 10-1.** Solvated 1D Fourier-shaped POPC membrane using TS2CG (left), and after simulation using GROMACS (right). Visualized with VMD.
 
 Upon completing the production run, you will observe that the system transitions into a flat bilayer, as expected. This is where introducing a “Wall,” as discussed in the second part of Tutorial 6, becomes useful.
