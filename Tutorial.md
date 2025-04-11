@@ -115,7 +115,7 @@ alt="Tutorial 6 Image" width="200" height="50">
   <tr>
     <td>
       <a href="https://github.com/weria-pezeshkian/TS2CG-v2.0/wiki/Tutorial-10">
-        <img src="https://github.com/user-attachments/assets/97d54cb9-ebae-48c5-b803-10833f33aaea" alt="Tutorial 10 Image" width="200" height="75">
+        <img src="https://github.com/user-attachments/assets/8e042f35-84dd-4f99-8575-8c1b420d3e49" alt="Tutorial 10 Image" width="200" height="75">
       </a>
     </td>
     <td>
