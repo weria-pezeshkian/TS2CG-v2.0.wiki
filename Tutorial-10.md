@@ -28,6 +28,5 @@ Upon completing the production run, you will observe that the system transitions
 
 To proceed, use **SOL** again to solvate the equilibrated (in vacuum) 1D Fourier-shaped POPC bilayer with a wall. You will need the **eq_v.gro**, **system_2.top**, and **Wall.itp** files from the second part of Tutorial 6. After solvation, simulate the system using GROMACS, following the same steps as above. The wall beads should be restrained for the energy minimization and equilibration steps.
 
-
-![tut10-2](https://github.com/user-attachments/assets/8e042f35-84dd-4f99-8575-8c1b420d3e49)
+![tut10-2](https://github.com/user-attachments/assets/9fe5b06e-dd88-4708-aa04-27b33a8faba6)
 **Fig. 10-2.** Solvated 1D Fourier-shaped POPC membrane with a wall using TS2CG (left), and after simulation using GROMACS (right). Visualized with VMD.
