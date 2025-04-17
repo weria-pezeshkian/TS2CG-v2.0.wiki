@@ -96,7 +96,7 @@ This system can be simulated using the steps described in the first part of this
 	2.	Defining a freeze group in the **.mdp** file.
 An example **.mdp** file is available in **files/mdp/Wall**. In this tutorial, the second method is used.
 
-![tut6-2](https://github.com/user-attachments/assets/fe44fb41-8f14-42bc-8a2d-6d24e65b06f2)
+![tut6-2](https://github.com/user-attachments/assets/7ba313c7-945c-4cb5-9a65-91c0d5a3a858)
 **Fig. 6-2.** Initial structure of the 1D Fourier-shaped POPC membrane with wall (left) and the system after a brief vacuum simulation using GROMACS (right). Visualized with VMD.
 
 
