@@ -15,7 +15,7 @@ The first step in converting (backmapping) a TS file into a coarse-grained (CG) 
 The command to run this step is:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4   4   4 
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4 
 ```
 
 This command reads the **.tsi** file and extends the structure based on the specified rescaling factors (Note: in the previous version, the rescalefactor had only one value). The output consists of two folders:
