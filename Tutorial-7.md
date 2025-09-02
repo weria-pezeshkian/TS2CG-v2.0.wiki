@@ -62,7 +62,7 @@ To modify the point folder, use the following command:
 
 
 ```
-TS2CG DOP -i domain_input.txt -ni input_DOP.str -k 10
+TS2CG DOP -s domain_input.txt -ni input_DOP.str -k 10
 ```
 
 This command will generate a new, updated point folder and a new **.str** file called **input_DOP.str**, which contains information about the different domains based on the **domain_input.txt** file.
