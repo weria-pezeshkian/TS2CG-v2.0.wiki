@@ -6,26 +6,45 @@ The files needed for the tutorial can be manually downloaded [here](https://gith
 In the **.str** file, shape information is defined as follows to create different structures.
 
 ```
-Cylinder                                     1D Fourier Shape
-[Shape Data]                                 [Shape Data]
-ShapeType    Cylinder                        ShapeType    1D_PBC_Fourier 
-Box    40    40    40                        Box    30    10    20
-Density      2                               Density      3     1
-Thickness    3.8                             Thickness    3.8     
-Radius       12                              WallRange    0     1    0    1  
-End                                          Mode         1.5   1    0
-                                             Mode         2.5   2    0  
+Cylinder
+[Shape Data]
+ShapeType    Cylinder
+Box    40    40    40
+Density      2     
+Thickness    3.8
+Radius       12
+End        
 
-Sphere                                       Flat
-[Shape Data]                                 [Shape Data]
-ShapeType    Sphere                          ShapeType    Flat         
-Box    40    40    40                        Box    40    40    40
-Density      2                               Density      2     2
-Thickness    3.8                             Thickness    3.8  
-WallDensity  1      1                        WallRange    0     1    0    1
-DL           0.2                             End
+1D Fourier Shape
+[Shape Data]
+ShapeType    1D_PBC_Fourier 
+Box    30    10    20
+Density      3     1
+Thickness    3.8     
+WallRange    0     1    0    1  
+Mode         1.5   1    0
+Mode         2.5   2    0  
+End
+
+Sphere 
+[Shape Data]
+ShapeType    Sphere
+Box    40    40    40
+Density      2       
+Thickness    3.8     
+WallDensity  1      1
+DL           0.2     
 Radius       15                                           
 End                                  
+
+Flat
+[Shape Data]
+ShapeType    Flat         
+Box    40    40    40
+Density      2     2
+Thickness    3.8  
+WallRange    0     1    0    1
+End                         
  
 ```
 **Note**: While the shape type must be specified, the other options are optional. You can use default values for the remaining parameters.
