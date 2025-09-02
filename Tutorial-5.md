@@ -13,7 +13,7 @@ First, we need to select vertices for protein placement in the **.tsi** file. Af
 Start by using the command below to obtain a **.gro** file containing the vertex positions of our vesicle:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2
 ```
 
 Identify the vertices where you would like to place the proteins by opening the **Upper.gro** file (located in the **pointvisualization_data** folder) in a visualization software of your choice, such as VMD. For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
