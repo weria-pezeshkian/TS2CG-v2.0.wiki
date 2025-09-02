@@ -10,7 +10,7 @@ This tutorial is divided into two parts. In the first part you will use the inpu
 Use the following command to generate the point folder. 
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4  -o point_vesicle
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4 -o point_vesicle
 ```
 Since you are using the input files from Tutorial 4, the output from **PLM** will contain three proteins in total, two of type 1 and one protein of type 2. This can be seen in **point_vesicle/IncData.dat**.
 
@@ -28,7 +28,7 @@ In tutorial 4 you would now use **TS2CG PCG** to build the system but in this tu
 Use **TS2CG INU -h** for available flags. This function will modify the point folder by adding more proteins of your choice. For example, to add three proteins of type 1 in the outer leaflet you can run the following command:  
 
 ```
-TS2CG INU -p point_vesicle -n 3 -t 1 -r 5 -o point_vesicle_new -l outer
+TS2CG INU -p point_vesicle -n 3 -t 1 -r 5 -o point_vesicle_new
 ```
 This command will modify the **point** folder and save the updated **point** folder as **point_vesicle_new**. 
 
@@ -38,7 +38,7 @@ Now we also want to add some of the protein of type 2 by modifying the **point_v
 Execute the following command: 
 
 ```
-TS2CG INU -p point_vesicle_new -n 2 -t 2 -r 5 -o point_vesicle_new2 -l outer 
+TS2CG INU -p point_vesicle_new -n 2 -t 2 -r 5 -o point_vesicle_new2 
 ```
 
 **NOTE:** Different values of the **–-radius** flag will alter the number of available positions to place proteins, a larger radius will result in fewer protein positions. 
@@ -98,7 +98,7 @@ In this tutorial, you will place the proteins in the negatively curved region by
 Execute **INU** by using the following command:
 
 ```
-TS2CG INU -p point_SmallCurved -n 10 -t 1 -r 5 -c -0.5 -k 100 -o point_SmallCurved_new -l both 
+TS2CG INU -p point_SmallCurved -n 10 -t 1 -r 5 -c -0.5 -k 100 -o point_SmallCurved_new 
 ```
 The modifications will be saved in a new point folder called **point_new**.
  
