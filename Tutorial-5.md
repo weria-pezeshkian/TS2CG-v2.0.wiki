@@ -13,7 +13,7 @@ First, we need to select vertices for protein placement in the **.tsi** file. Af
 Start by using the command below to obtain a **.gro** file containing the vertex positions of our vesicle:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0  -rescalefactor 0.2 0.2 0.2 -Mashno 0
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
 ```
 
 Identify the vertices where you would like to place the proteins by opening the **Upper.gro** file (located in the **pointvisualization_data** folder) in a visualization software of your choice, such as VMD. For this tutorial, we selected vertices **5** and **22** to place two copies of **protein1**, and vertex **30** for one copy of **protein2**.
@@ -116,7 +116,7 @@ This configuration ensures that each protein and lipid domain is correctly defin
 Now perform **PLM** and **PCG**:
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor 4 4 4 
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4 
 ```
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system 
@@ -149,7 +149,7 @@ exclusion  1
 First, execute **PLM**:
 
 ```
-TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8  -rescalefactor 4 4 4   
+TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4   
 ```
 To place a circular lipid domain with domain ID 1 and a radius of 4 around protein1, execute the following commands (r specifies the radius, d the domain, and T the inclusion type as specified in the inclusions):
 
