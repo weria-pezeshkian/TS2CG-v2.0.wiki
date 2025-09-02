@@ -24,7 +24,7 @@ The remaining lines remain unchanged as an empty domain field will default to do
 >
 >  The line selections above are somewhat arbitrary. For a more precise choice of lines, you can use the following command:
 > ```
-> TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2 -Mashno 0
+> TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 0 -rescalefactor 0.2 0.2 0.2
 > ```
 > This command will generate a down-scaled sphere while retaining the original number of vertices (using -Mashno 0) . Next, navigate to the **pointvisualization_data** folder and open **Upper.gro** in a visualization software of your choice (such as VMD). This will allow you to visualize the structure and identify specific lines to modify.
 > Once you’ve selected the appropriate lines, update the **Sphere.tsi** file by adding the domain ID to the end of each selected line. Then, proceed with the tutorial.
@@ -47,7 +47,7 @@ End
 Next, execute **PLM** and **PCG** using the commands below to generate a vesicle with three lipid domains.
 
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4    4    4  
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4  
 ```
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system   
@@ -97,14 +97,14 @@ An alternate approach to place circular domains at certain positions is provided
 Use **Sphere_2.tsi** without adding any lipid domains and execute **PLM** with the following command:
 
 ```
-TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8 -rescalefactor 4   4   4
+TS2CG PLM -TSfile Sphere_2.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4
 ```
 Next, identify the beads on which you want to create lipid domains. In this example, points [5, 22] are selected for domain 1 and point [30] for domain 2, while all other points remain in domain 0. 
 
 To create a circular lipid domain with domain ID 1 and an example radius of 4 around points [5, 22], execute the following command:
 
 ```
-TS2CG DAI -p point -r 4 -d 1 -dummy 5,22
+TS2CG DAI -p point -r 4 -d 1 -m 5,22
 ```
 
 r specifies the radius of the circular domain around the points, and d tells the DAI program to populate it with domain 1.
@@ -112,7 +112,7 @@ r specifies the radius of the circular domain around the points, and d tells the
 Similarly, to create a circular domain for domain 2:
 
 ```
-TS2CG DAI -p point -r 5 -d 2 -dummy 30
+TS2CG DAI -p point -r 5 -d 2 -m 30
 ```
 This will update the point folder and place a circular domain with domain ID 2 and a radius of 5 around point 30.
 Note that if the circle for domain 2 overlaps a circle for domain 1, it will overwrite domain 1.
