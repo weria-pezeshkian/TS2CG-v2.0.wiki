@@ -13,7 +13,7 @@ DOPC  0.5 0.5 0.67
 End
 ```
 ```
-TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8  -rescalefactor  4  4  4 
+TS2CG PLM -TSfile Sphere.tsi -bilayerThickness 3.8 -rescalefactor 4 4 4 
 ```
 ```
 TS2CG PCG -str input.str -Bondlength 0.2 -LLIB ./files/Martini3.LIB -defout system    
