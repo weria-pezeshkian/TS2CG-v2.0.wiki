@@ -1,7 +1,8 @@
 ```Description Martini Map CG
 Version Martini 3
-;Martini 3 lipid library for TS2CG1.1
-;Made by Reinier de Vries on 31-03-2021. Last updated: 04-05-2021
+;Martini 3 lipid library for TS2CG2.0
+;Made by Reinier de Vries on 31-03-2021 for TS2CG 1.1.
+;Subject to change as the library expands
 ;NOTE: Bead atom names don't match current Martini 3 bead atom names, use -maxwarn in GROMACS to ignore this. (Inconsistency in naming of tail beads in Martini 3)
 
 [DAPC]
