@@ -4,4 +4,6 @@ To install TS2CG, venture forth to [Installation](Download-and-install-TS2CG).
 
 Tutorials can be found at [[Tutorial]].
 
+Other useful resources can be found at [[Help]].
+
 The user manual can be found under [[Manual]].
